@@ -152,6 +152,13 @@
       "kind": "drawdown",
       "summary": "하락 브리핑(시장 전반): SOL −30%",
       "ts": 1795860832
+    },
+    {
+      "id": "dd-2026112900-XRP3",
+      "incident": null,
+      "kind": "drawdown",
+      "summary": "하락 브리핑(시장 전반): XRP −30%",
+      "ts": 1795912184
     }
   ],
   "coins": {
@@ -166,14 +173,14 @@
       "level": 3
     },
     "SOL": {
-      "anchor_high": "100.53",
-      "anchor_time": 1793300400,
+      "anchor_high": "98.5",
+      "anchor_time": 1793336400,
       "level": 2
     },
     "XRP": {
       "anchor_high": "1.34",
       "anchor_time": 1793804400,
-      "level": 2
+      "level": 3
     }
   },
   "depeg": {},
@@ -1225,6 +1232,14 @@
           "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
           "ts": 1795874400,
           "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it"
+        },
+        {
+          "id": "media:https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+          "official": false,
+          "source": "The Block",
+          "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+          "ts": 1795898027,
+          "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
         }
       ],
       "metrics": {},
@@ -1237,54 +1252,6 @@
   },
   "liveness": {},
   "news": [
-    {
-      "published": {
-        "raw": "Thu, 19 Nov 2026 19:08:24 +0000",
-        "ts": 1795115304,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "Anthropic shares surged on their Nasdaq debut, but stocks slid and Bitcoin fell lower. Its daily chart shows deeply oversold momentum, a strong downtrend, and fragile support.",
-      "title": "Bitcoin Enters Death Cross as Anthropic IPO Fails to Lift Wall Street",
-      "url": "https://decrypt.co/383655/bitcoin-enters-death-cross-anthropic-ipo"
-    },
-    {
-      "published": {
-        "raw": "Thu, 19 Nov 2026 19:53:42 +0000",
-        "ts": 1795118022,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "USDS held its $1 peg as a large holder linked to Poloniex withdrew much of decentralized protocol Sky's USDC liquidity backing its stablecoins.",
-      "title": "Sky's USDS stablecoin shrinks 35% as $1.5 billion exits reserves after illicit-finance report",
-      "url": "https://www.coindesk.com/business/2026/11/19/sky-s-usds-stablecoin-shrinks-35-as-usd1-5-billion-exits-reserves-after-illicit-finance-report"
-    },
-    {
-      "published": {
-        "raw": "Thu, 19 Nov 2026 20:20:59 +0000",
-        "ts": 1795119659,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "Quintenz said the possibility of insider trading doesn't make a market illegal and that enforcement should back up exchanges' efforts to prevent it.",
-      "title": "Kalshi’s Quintenz says insider trading is ‘just easier to see’ in prediction markets than stocks",
-      "url": "https://www.theblock.co/news/markets/2026-11-19-kalshi-quintenz-insider-trading-prediction-markets-stocks-444133"
-    },
-    {
-      "published": {
-        "raw": "Thu, 19 Nov 2026 20:46:02 +0000",
-        "ts": 1795121162,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "A new post-quantum signature proposal aims to secure Bitcoin’s future, but balancing user safety and efficiency comes with hurdles.",
-      "title": "Meet SHRINCS: Bitcoin's Emerging Frontrunner for a Post-Quantum Signature",
-      "url": "https://decrypt.co/383666/meet-shrincs-bitcoin-emerging-frontrunner-post-quantum-signature"
-    },
     {
       "published": {
         "raw": "Fri, 20 Nov 2026 03:32:30 +0000",
@@ -4224,6 +4191,30 @@
       "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
       "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
       "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter"
+    },
+    {
+      "published": {
+        "raw": "Sat, 28 Nov 2026 19:06:11 +0000",
+        "ts": 1795892771,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
+    },
+    {
+      "published": {
+        "raw": "Sat, 28 Nov 2026 20:33:47 +0000",
+        "ts": 1795898027,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged.",
+      "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
     }
   ],
   "seen": {
@@ -4555,9 +4546,6 @@
       "kraken-blog:https://blog.kraken.com/product/promotions/100000-kraken-pro-xstocks-trading-challenge"
     ],
     "media": [
-      "media:https://decrypt.co/382458/elon-musk-tesla-spacex-block-okx-ice-tokenized-stock",
-      "media:https://decrypt.co/382459/brazil-mercado-bitcoin-will-refund-users-40-million-hack",
-      "media:https://www.theblock.co/news/regulation/2026-11-03-midterm-election-odds-polymarket-kalshi-democrats-432461",
       "media:https://decrypt.co/382464/cftc-traders-bet-stocks-with-crypto-style-perpetual-futures",
       "media:https://decrypt.co/382465/crypto-docs-gitbook-ai-agent-security-breach",
       "media:https://decrypt.co/382469/justin-sun-sanctions-trump-backed-world-liberty-uae-ties",
@@ -5554,7 +5542,10 @@
       "media:https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
       "media:https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
       "media:https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-      "media:https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter"
+      "media:https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+      "media:https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "media:https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+      "media:https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607"
     ],
     "okx": [
       "okx:okx-will-launch-re-usd-for-spot-trading",
@@ -6132,7 +6123,8 @@
       "status:kraken:fj8rtq8hh1cz:2bh4yr0gwcr9",
       "status:kraken:fj8rtq8hh1cz:x1nw0h3lx340",
       "status:kraken:fj8rtq8hh1cz:yf241528v5j0",
-      "status:kraken:fj8rtq8hh1cz:kc2yj0qlbsgs"
+      "status:kraken:fj8rtq8hh1cz:kc2yj0qlbsgs",
+      "status:kraken:j3t063p434yl:27j44n9gbf8w"
     ],
     "status:solana": [
       "status:solana:3cvfj59zzrgs:j8mfqt6lj9nk",
@@ -6228,7 +6220,8 @@
     "dd-2026112020-BTC3",
     "weekly-2026-11-23",
     "ev:Binance:security_incident:1795468434",
-    "dd-2026112810-SOL3"
+    "dd-2026112810-SOL3",
+    "dd-2026112900-XRP3"
   ],
   "sources": {
     "ai:claude": {
