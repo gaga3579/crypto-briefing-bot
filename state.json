@@ -173,8 +173,8 @@
       "level": 3
     },
     "SOL": {
-      "anchor_high": "98.5",
-      "anchor_time": 1793336400,
+      "anchor_high": "98.06",
+      "anchor_time": 1793804400,
       "level": 2
     },
     "XRP": {
@@ -1252,126 +1252,6 @@
   },
   "liveness": {},
   "news": [
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 03:32:30 +0000",
-        "ts": 1795145550,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Bitcoin remains under pressure after Anthropic's IPO as Nasdaq futures dip below their 200-day average.",
-      "title": "Bitcoin hits four-month low after Anthropic's IPO as tech stocks wilt",
-      "url": "https://www.coindesk.com/markets/2026/11/20/bitcoin-hits-four-month-low-after-anthropic-s-ipo-as-tech-stocks-wilt"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 04:24:05 +0000",
-        "ts": 1795148645,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "Coinbase said event contracts already qualify as swaps under the CEA and that explicit inclusion would provide greater regulatory certainty.",
-      "title": "Coinbase backs CFTC proposal to distinguish prediction market contracts from gambling",
-      "url": "https://www.theblock.co/news/business/2026-11-19-coinbase-backs-cftc-prediction-markets-444152"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 04:28:52 +0000",
-        "ts": 1795148932,
-        "tz_assumed": false
-      },
-      "score": 4,
-      "source": "CoinDesk",
-      "summary": "Coinbase Custody will continue serving all three funds after Gemini's contracts end in February.",
-      "title": "VanEck drops Gemini as custodian of its bitcoin, ether and SOL ETFs",
-      "url": "https://www.coindesk.com/markets/2026/11/20/vaneck-drops-gemini-as-custodian-of-its-bitcoin-ether-and-sol-etfs"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 04:58:08 +0000",
-        "ts": 1795150688,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Glamsterdam was originally targeted for December, but developers now say January is the earliest possible date as companies work to fix affected smart contracts.",
-      "title": "Ethereum’s next big upgrade is pushed into 2027 by apps it would break",
-      "url": "https://www.coindesk.com/tech/2026/11/20/ethereum-s-next-big-upgrade-is-pushed-into-2027-by-apps-it-would-break"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 05:20:51 +0000",
-        "ts": 1795152051,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Wall Street piled into Bitcoin funds in the third quarter, ending a three-quarter selling streak, according to Galaxy Research. But the buying has given way to renewed selling this quarter.",
-      "title": "Big money bought a net $4 billion of bitcoin funds in Q3, ending 9 months of selling",
-      "url": "https://www.coindesk.com/markets/2026/11/20/big-money-bought-a-net-usd4-billion-of-bitcoin-funds-in-q3-ending-9-months-of-selling"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 05:32:25 +0000",
-        "ts": 1795152745,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "PowerCompute had its lender sell 267 pledged bitcoin in September, wiping out most of its debt, and ended the month with about $650,000 in cash and a going-concern warning.",
-      "title": "This Bitcoin miner sold 267 BTC to clear $22 million debt. It still may not survive",
-      "url": "https://www.coindesk.com/markets/2026/11/20/this-bitcoin-miner-sold-267-btc-to-clear-usd22-million-debt-it-still-may-not-survive"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 05:40:00 +0000",
-        "ts": 1795153200,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "The Block",
-      "summary": "In today's newsletter, CFTC Chair Selig outlines how Hyperliquid and other onchain venues could enter the US; Ripple's Alderoty doubts Elizabeth Warren will set US crypto policy; and more.",
-      "title": "CFTC Chair on Hyperliquid and onchain venues, Ripple CLO doubts Elizabeth Warren will set crypto policy, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-11-20-cftc-chair-hyperliquid-ripple-clo-elizabeth-warren-crypto-policy-more-news-444143"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 06:08:28 +0000",
-        "ts": 1795154908,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "About $1.7 billion traded through a Hyperliquid contract on the AI company’s shares in 24 hours, and the biggest position heading into Friday’s Nasdaq open is a $30 million short.",
-      "title": "Anthropic shares may fall 5% at Friday’s open, crypto futures suggest",
-      "url": "https://www.coindesk.com/markets/2026/11/20/crypto-traders-have-anthropic-trading-below-its-first-nasdaq-close-on-hyperliquid"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 06:12:15 +0000",
-        "ts": 1795155135,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Gold fell to its lowest level since September 2025 on Friday, and the same catalyst driving its decline is likely also weighing on bitcoin.",
-      "title": "Here's what's crashing gold and likely weighing on bitcoin too",
-      "url": "https://www.coindesk.com/markets/2026/11/20/here-s-what-s-crashing-gold-and-likely-weighing-on-bitcoin-too"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 08:04:40 +0000",
-        "ts": 1795161880,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "The sell-off hit Wagyu’s XMR1 token, separate from Monero and Hyperliquid’s XMR futures market.",
-      "title": "Wrapped Monero token plunges 99% as issuer-linked wallet sells $13.5 million",
-      "url": "https://www.coindesk.com/markets/2026/11/20/wrapped-monero-token-plunges-99-as-issuer-linked-wallet-sells-usd13-5-million"
-    },
     {
       "published": {
         "raw": "Fri, 20 Nov 2026 10:02:03 +0000",
@@ -6124,7 +6004,9 @@
       "status:kraken:fj8rtq8hh1cz:x1nw0h3lx340",
       "status:kraken:fj8rtq8hh1cz:yf241528v5j0",
       "status:kraken:fj8rtq8hh1cz:kc2yj0qlbsgs",
-      "status:kraken:j3t063p434yl:27j44n9gbf8w"
+      "status:kraken:j3t063p434yl:27j44n9gbf8w",
+      "status:kraken:j3t063p434yl:vxdvzrhtfrrf",
+      "status:kraken:j3t063p434yl:mpqcw65yn70j"
     ],
     "status:solana": [
       "status:solana:3cvfj59zzrgs:j8mfqt6lj9nk",
