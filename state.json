@@ -1,33 +1,6 @@
 {
   "briefings": [
     {
-      "id": "dd-2026103015-BTC1-ETH1-SOL2-XRP1",
-      "kind": "drawdown",
-      "summary": "하락 브리핑(시장 전반): BTC −10%, ETH −10%, SOL −20%, XRP −10%",
-      "ts": 1793374154
-    },
-    {
-      "id": "ev:binance:c5a8729a97ac486d963784d96c5642d7",
-      "incident": "Binance:security_incident:1793375480",
-      "kind": "event",
-      "summary": "사건 브리핑: Binance 보안 사고",
-      "ts": 1793375480
-    },
-    {
-      "id": "dd-2026103016-ETH2",
-      "incident": null,
-      "kind": "drawdown",
-      "summary": "하락 브리핑(시장 전반): ETH −20%",
-      "ts": 1793376070
-    },
-    {
-      "id": "fu:binance:d3306d9dca5243548c813b605e1d1751",
-      "incident": "Binance:security_incident:1793375480",
-      "kind": "followup",
-      "summary": "후속 브리핑: Binance 보안 사고 (피해 규모 첫 공식 수치)",
-      "ts": 1793392888
-    },
-    {
       "id": "weekly-2026-11-02",
       "incident": null,
       "kind": "weekly",
@@ -159,6 +132,13 @@
       "kind": "drawdown",
       "summary": "하락 브리핑(시장 전반): XRP −30%",
       "ts": 1795912184
+    },
+    {
+      "id": "weekly-2026-11-30",
+      "incident": null,
+      "kind": "weekly",
+      "summary": "주간 요약 (2026-11-30)",
+      "ts": 1795996785
     }
   ],
   "coins": {
@@ -1252,90 +1232,6 @@
   },
   "liveness": {},
   "news": [
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 18:13:52 +0000",
-        "ts": 1795198432,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "CoinDesk",
-      "summary": "Bitcoin is closing in on its $57,700 summer low as Delphi Digital strategist warns the Fed could make matters worse and STS Digital sees cash as the place to hide.",
-      "title": "Bitcoin plunges below $59,000 as rush to cash puts new bear market lows back in play",
-      "url": "https://www.coindesk.com/markets/2026/11/20/bitcoin-plunges-below-usd59-000-as-rush-to-cash-puts-new-bear-market-lows-back-in-play"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 18:17:39 +0000",
-        "ts": 1795198659,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "Bitcoin's recent price drop has widened the gap between its market price and JPMorgan's estimated production cost of $86,000.",
-      "title": "JPMorgan says bitcoin price correction widens gap to estimated $86,000 production cost",
-      "url": "https://www.theblock.co/news/markets/2026-11-20-jpmorgan-bitcoin-price-correction-gap-86000-production-cost-444763"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 18:22:39 +0000",
-        "ts": 1795198959,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "The Block",
-      "summary": "Elliptic says little has likely been cashed out, despite a sharp rise in bitcoin mixing since Nov. 17.",
-      "title": "Binance hack laundering ramps up as $149 million in bitcoin mixed through coinjoins: Elliptic",
-      "url": "https://www.theblock.co/news/markets/2026-11-20-binance-hack-laundering-ramps-up-149-million-bitcoin-mixed-coinjoins-elliptic-444758"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 18:46:03 +0000",
-        "ts": 1795200363,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "Decrypt",
-      "summary": "The firm bought 934,968 Anthropic shares across six ETFs on the Claude maker’s Nasdaq debut while trimming a combined $4.1 million from its Ethereum and Solana staking ETFs.",
-      "title": "Cathie Wood Bets $91M on Anthropic IPO While Paring Crypto Exposure",
-      "url": "https://decrypt.co/383737/cathie-wood-bets-91m-anthropic-ipo-paring-crypto-exposure"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 19:41:52 +0000",
-        "ts": 1795203712,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "Rep. Sean Casten, who could have a top spot in Congress next year, is clamping down on insider trading in prediction markets.",
-      "title": "Rep. Casten seeks to curb prediction market insider trading with DOJ whistleblower program",
-      "url": "https://www.theblock.co/news/regulation/2026-11-20-rep-casten-seeks-curb-prediction-market-insider-trading-doj-whistleblower-program-444779"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 20:36:54 +0000",
-        "ts": 1795207014,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "Decrypt",
-      "summary": "Nvidia shares fell about 13% to a 52-week low after reports that SEC enforcement staff are examining potential accounting issues, adding to pressure on the chipmaker after Jensen Huang’s resignation.",
-      "title": "Nvidia Shares Sink to 52-Week Low After Report SEC Is Probing Accounting",
-      "url": "https://decrypt.co/383744/nvidia-shares-sink-52-week-low-sec-probing-accounting"
-    },
-    {
-      "published": {
-        "raw": "Fri, 20 Nov 2026 22:05:31 +0000",
-        "ts": 1795212331,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "CoinDesk",
-      "summary": "The firm is the latest to join in building blockchain-based stock markets under the agency’s five-year \"innovation exemption\" for tokenized trading.",
-      "title": "Fairmint plans tokenized stock venue on Canton, Ethereum under SEC experiment",
-      "url": "https://www.coindesk.com/business/2026/11/20/fairmint-plans-tokenized-stock-venue-on-canton-ethereum-under-sec-experiment"
-    },
     {
       "published": {
         "raw": "Sat, 21 Nov 2026 04:10:07 +0000",
@@ -3843,6 +3739,66 @@
       "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
       "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+    },
+    {
+      "published": {
+        "raw": "Sun, 29 Nov 2026 18:27:05 +0000",
+        "ts": 1795976825,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+    },
+    {
+      "published": {
+        "raw": "Sun, 29 Nov 2026 19:53:07 +0000",
+        "ts": 1795981987,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "The Block",
+      "summary": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab.",
+      "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+      "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
+    },
+    {
+      "published": {
+        "raw": "Sun, 29 Nov 2026 21:21:22 +0000",
+        "ts": 1795987282,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "The Block",
+      "summary": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.",
+      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
+      "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626"
+    },
+    {
+      "published": {
+        "raw": "Sun, 29 Nov 2026 22:22:44 +0000",
+        "ts": 1795990964,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "CoinDesk",
+      "summary": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto"
+    },
+    {
+      "published": {
+        "raw": "Sun, 29 Nov 2026 22:37:00 +0000",
+        "ts": 1795991820,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "CoinDesk",
+      "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
     }
   ],
   "seen": {
@@ -4177,11 +4133,6 @@
       "kraken-blog:https://blog.kraken.com/product/promotions/100000-kraken-pro-xstocks-trading-challenge"
     ],
     "media": [
-      "media:https://www.theblock.co/news/regulation/2026-11-03-cz-calls-for-crypto-security-alliance-ai-driven-attacks-accelerate-binance-hack-432458",
-      "media:https://decrypt.co/382467/crowdstrike-ai-agent-kill-switch-acquire-fiddler-ai",
-      "media:https://decrypt.co/382471/anthropic-ai-cheaper-use-problem-for-business",
-      "media:https://www.theblock.co/news/regulation/2026-11-03-sec-no-action-letter-canton-coin-digital-commodity-432492",
-      "media:https://www.coindesk.com/policy/2026/11/03/cftc-gets-into-legal-clash-over-stock-perps-after-having-cleared-path-for-crypto-version",
       "media:https://decrypt.co/382474/tether-holds-150000-bitcoin-ceo-says",
       "media:https://www.coindesk.com/business/2026/11/03/what-happens-if-north-korea-steals-wall-street-s-tokenized-assets-next",
       "media:https://www.coindesk.com/policy/2026/11/03/what-voters-said-about-their-views-on-crypto",
@@ -5176,7 +5127,12 @@
       "media:https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
       "media:https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
       "media:https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
-      "media:https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+      "media:https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "media:https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "media:https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+      "media:https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+      "media:https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "media:https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
     ],
     "okx": [
       "okx:okx-will-launch-re-usd-for-spot-trading",
@@ -5854,7 +5810,8 @@
     "weekly-2026-11-23",
     "ev:Binance:security_incident:1795468434",
     "dd-2026112810-SOL3",
-    "dd-2026112900-XRP3"
+    "dd-2026112900-XRP3",
+    "weekly-2026-11-30"
   ],
   "sources": {
     "ai:claude": {
@@ -5952,5 +5909,5 @@
   },
   "unsent": [],
   "version": 1,
-  "weekly_last": "2026-11-23"
+  "weekly_last": "2026-11-30"
 }
