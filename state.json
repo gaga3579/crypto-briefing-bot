@@ -1234,54 +1234,6 @@
   "news": [
     {
       "published": {
-        "raw": "Sat, 21 Nov 2026 04:10:07 +0000",
-        "ts": 1795234207,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "BTC's sell-off deepened on Saturday, with prices hitting two-year lows under $57,000.",
-      "title": "Bitcoin tanks below $57,000 for the first time in two years, and its not alone",
-      "url": "https://www.coindesk.com/markets/2026/11/21/bitcoin-tanks-below-usd57-000-for-the-first-time-in-two-years-and-its-not-alone"
-    },
-    {
-      "published": {
-        "raw": "Sat, 21 Nov 2026 04:30:00 +0000",
-        "ts": 1795235400,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "The Block",
-      "summary": "In today's newsletter, JPMorgan says bitcoin's price drop puts more pressure on miners; Senate passes bill to ban prediction markets tied to death and war; and more.",
-      "title": "JPMorgan says bitcoin’s price drop pressures miners, Senate passes ‘Death Bets Act’, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-11-20-jpmorgan-bitcoin-price-drop-miners-senate-passes-death-bets-act-more-crypto-news-444786"
-    },
-    {
-      "published": {
-        "raw": "Sat, 21 Nov 2026 05:59:19 +0000",
-        "ts": 1795240759,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "CoinDesk",
-      "summary": "The token broke its previous November lows during Saturday's crypto selloff, with long positions accounting for most XRP liquidations and technical indicators showing further weakness.",
-      "title": "XRP falls 10% as long bets unwind and ETF assets slip below $1 billion",
-      "url": "https://www.coindesk.com/markets/2026/11/21/xrp-falls-10-as-long-bets-unwind-and-etf-assets-slip-below-usd1-billion"
-    },
-    {
-      "published": {
-        "raw": "Sat, 21 Nov 2026 06:16:42 +0000",
-        "ts": 1795241802,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Bitcoin Core shipped fixes on Friday for a bug flagged by Loupe, an open-source scanner from Block’s Spiral that uses AI agents to examine bitcoin code.",
-      "title": "Bitcoin nodes could be stalled by repeating one ID 50,000 times. AI found the bug",
-      "url": "https://www.coindesk.com/markets/2026/11/21/bitcoin-nodes-could-be-stalled-by-repeating-one-id-50-000-times-ai-found-the-bug"
-    },
-    {
-      "published": {
         "raw": "Sat, 21 Nov 2026 12:30:00 +0000",
         "ts": 1795264200,
         "tz_assumed": false
@@ -3799,6 +3751,30 @@
       "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
       "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
       "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
+    },
+    {
+      "published": {
+        "raw": "Mon, 30 Nov 2026 04:15:23 +0000",
+        "ts": 1796012123,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
+      "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
+    },
+    {
+      "published": {
+        "raw": "Mon, 30 Nov 2026 05:13:26 +0000",
+        "ts": 1796015606,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
     }
   ],
   "seen": {
@@ -3907,7 +3883,8 @@
       "binance:e0bb9f905db04290b72430ced6f4aae7",
       "binance:b107485f11c445bf93bf877b8472c9d5",
       "binance:b3fb3864ae1743ce8a2c4eb3417e09f4",
-      "binance:33056fdf133147dd9bcae473ad6623cc"
+      "binance:33056fdf133147dd9bcae473ad6623cc",
+      "binance:af27d587264a480d85166b57f3460868"
     ],
     "bybit": [
       "bybit:9996",
@@ -4102,7 +4079,8 @@
       "bybit:10204",
       "bybit:10205",
       "bybit:10206",
-      "bybit:10207"
+      "bybit:10207",
+      "bybit:10208"
     ],
     "kraken-blog": [
       "kraken-blog:https://blog.kraken.com/kraken-vip/three-nights-in-jackson-hole",
@@ -4133,8 +4111,6 @@
       "kraken-blog:https://blog.kraken.com/product/promotions/100000-kraken-pro-xstocks-trading-challenge"
     ],
     "media": [
-      "media:https://decrypt.co/382474/tether-holds-150000-bitcoin-ceo-says",
-      "media:https://www.coindesk.com/business/2026/11/03/what-happens-if-north-korea-steals-wall-street-s-tokenized-assets-next",
       "media:https://www.coindesk.com/policy/2026/11/03/what-voters-said-about-their-views-on-crypto",
       "media:https://decrypt.co/382476/openai-ai-data-centers-rebrand-protect-power-grid",
       "media:https://www.coindesk.com/tech/2026/11/03/election-2026-coindesk-live-blog",
@@ -5132,7 +5108,9 @@
       "media:https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
       "media:https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
       "media:https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
-      "media:https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
+      "media:https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "media:https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+      "media:https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
     ],
     "okx": [
       "okx:okx-will-launch-re-usd-for-spot-trading",
