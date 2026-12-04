@@ -164,734 +164,8 @@
     }
   },
   "depeg": {},
-  "heartbeat": "2026-12-03",
+  "heartbeat": "2026-12-04",
   "incidents": {
-    "Binance:security_incident:1793375480": {
-      "briefed": true,
-      "closed_reason": "정정·철회",
-      "entity": "Binance",
-      "event_type": "security_incident",
-      "ext": {
-        "dropped": 0,
-        "entity": "Binance Futures",
-        "event_type": "other",
-        "facts": [
-          {
-            "source_quote": "That change will not be implemented.",
-            "text": "Binance states that the previously announced reduction of the TradFi Perps taker fee discount from 50% to 40% for VIP 4 to 9 users (effective 2026-11-05 08:00 UTC) will not be implemented."
-          },
-          {
-            "source_quote": "This notice supersedes the announcement of 2026-10-28.",
-            "text": "The 2026-11-04 notice supersedes the Binance announcement of 2026-10-28."
-          },
-          {
-            "source_quote": "VIP 4 to 9 users will continue to receive a 50% discount on taker fees for TradFi Perps, compared to the standard USDT taker fee rate.",
-            "text": "VIP 4 to 9 users continue to receive a 50% discount on TradFi Perps taker fees compared to the standard USDT taker fee rate, until further notice."
-          },
-          {
-            "source_quote": "Regular to VIP 3 users will continue to receive a 20% discount on taker fees for TradFi Perps, unchanged and unaffected by this notice.",
-            "text": "Regular to VIP 3 users continue to receive a 20% discount on TradFi Perps taker fees, unchanged by this notice."
-          }
-        ],
-        "is_correction": true,
-        "is_scheduled_maintenance": false,
-        "metrics": [],
-        "withdrawal_status": {
-          "assets": [],
-          "scope": "unknown",
-          "source_quote": "",
-          "status": "unknown"
-        }
-      },
-      "item": {
-        "id": "binance:e3424d3a781841eb8b507bc694c0ca3a",
-        "official": true,
-        "source": "binance",
-        "title": "Binance Futures Updates Trading Fee Discount for TradFi Perps (2026-11-04)",
-        "ts": 1793772000,
-        "url": "https://www.binance.com/en/support/announcement/detail/e3424d3a781841eb8b507bc694c0ca3a"
-      },
-      "key": "Binance:security_incident:1793375480",
-      "last": 1793772254,
-      "media": [
-        {
-          "id": "media:https://www.coindesk.com/business/2026/10/29/potential-multi-billion-binance-hack-hitting-crypto-markets",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance loses over $6 billion in 'biggest crypto hack in history'",
-          "ts": 1793308365,
-          "url": "https://www.coindesk.com/business/2026/10/29/potential-multi-billion-binance-hack-hitting-crypto-markets"
-        },
-        {
-          "id": "media:https://decrypt.co/382191/binance-suspected-hack-5-billion-tether-circle-freeze-crypto",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Binance Drained of $5.5 Billion in Suspected Hack, Tether and Circle Freeze $1.8 Billion",
-          "ts": 1793309784,
-          "url": "https://decrypt.co/382191/binance-suspected-hack-5-billion-tether-circle-freeze-crypto"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/markets/2026-10-29-binance-investigating-hack-suspicious-outflows-5-billion-432171",
-          "official": false,
-          "source": "The Block",
-          "title": "Binance investigating hack as suspicious outflows reach up to $5.8 billion",
-          "ts": 1793310556,
-          "url": "https://www.theblock.co/news/markets/2026-10-29-binance-investigating-hack-suspicious-outflows-5-billion-432171"
-        },
-        {
-          "id": "media:https://decrypt.co/382194/binance-hack-exit-ramps-defi-exchange-ethereum",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Binance Hacker Hunts for Exit Ramps as DeFi Exchanges Pause Markets",
-          "ts": 1793314668,
-          "url": "https://decrypt.co/382194/binance-hack-exit-ramps-defi-exchange-ethereum"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/10/30/binance-hack-drained-wallets-backing-customer-assets-reserve-data-shows",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance hack drained wallets backing customer assets, reserve data shows",
-          "ts": 1793319430,
-          "url": "https://www.coindesk.com/business/2026/10/30/binance-hack-drained-wallets-backing-customer-assets-reserve-data-shows"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/markets/2026-10-29-bitcoin-slides-below-77000-binance-hack-432183",
-          "official": false,
-          "source": "The Block",
-          "title": "Bitcoin slides below $77,000, BNB drops amid Binance hack",
-          "ts": 1793326951,
-          "url": "https://www.theblock.co/news/markets/2026-10-29-bitcoin-slides-below-77000-binance-hack-432183"
-        },
-        {
-          "id": "media:https://www.coindesk.com/policy/2026/10/29/crypto-s-longtime-foe-north-korea-s-lazarus-group-likely-behind-binance-hack-blockchain-sleuths",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Crypto's longtime foe, North Korea's Lazarus Group, likely behind Binance hack: blockchain sleuths",
-          "ts": 1793331371,
-          "url": "https://www.coindesk.com/policy/2026/10/29/crypto-s-longtime-foe-north-korea-s-lazarus-group-likely-behind-binance-hack-blockchain-sleuths"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/10/30/institutional-crypto-investors-rush-to-pull-funds-from-exchanges-after-binance-hack",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Institutional crypto investors rush to pull funds from exchanges after Binance hack",
-          "ts": 1793332600,
-          "url": "https://www.coindesk.com/markets/2026/10/30/institutional-crypto-investors-rush-to-pull-funds-from-exchanges-after-binance-hack"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/10/30/usd6-billion-binance-hack-sends-bitcoin-ether-tumbling-standard-chartered-sees-more-losses-ahead",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Standard Chartered sees more pain after $6 billion Binance hack sends bitcoin lower",
-          "ts": 1793332843,
-          "url": "https://www.coindesk.com/markets/2026/10/30/usd6-billion-binance-hack-sends-bitcoin-ether-tumbling-standard-chartered-sees-more-losses-ahead"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/10/30/binance-hacker-splits-usd1-4-billion-of-bitcoin-into-19-wallets-that-no-one-can-freeze",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance hacker splits $1.4 billion of bitcoin into 19 wallets that no one can freeze",
-          "ts": 1793335842,
-          "url": "https://www.coindesk.com/markets/2026/10/30/binance-hacker-splits-usd1-4-billion-of-bitcoin-into-19-wallets-that-no-one-can-freeze"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/10/30/coindcx-halts-new-crypto-futures-bets-as-binance-incident-disrupts-liquidity",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance hack bites India's largest crypto exchange as it curbs futures trading",
-          "ts": 1793338987,
-          "url": "https://www.coindesk.com/markets/2026/10/30/coindcx-halts-new-crypto-futures-bets-as-binance-incident-disrupts-liquidity"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/10/30/binance-hacker-dumps-a-little-known-2017-token-and-it-crashes-90",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance hacker dumps a little-known 2017 token and it crashes 90%",
-          "ts": 1793346847,
-          "url": "https://www.coindesk.com/markets/2026/10/30/binance-hacker-dumps-a-little-known-2017-token-and-it-crashes-90"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/10/30/live-news-binance-hack-rattles-crypto-as-intel-plunges-and-ai-spending-fears-hit-tech",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Live updates: Bitcoin falls to $77,000 as Binance exploit combines with tech woes",
-          "ts": 1793349412,
-          "url": "https://www.coindesk.com/markets/2026/10/30/live-news-binance-hack-rattles-crypto-as-intel-plunges-and-ai-spending-fears-hit-tech"
-        },
-        {
-          "id": "media:https://decrypt.co/382203/binance-finds-additional-points-of-breach-in-6-3b-hack",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Binance Finds 'Additional Points of Breach' in $6.3B Hack",
-          "ts": 1793352719,
-          "url": "https://decrypt.co/382203/binance-finds-additional-points-of-breach-in-6-3b-hack"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/10/30/crypto-liquidations-jump-to-usd1-57-billion-as-binance-hack-sends-bitcoin-ether-lower",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Crypto liquidations jump to $1.57 billion as Binance hack sends bitcoin, ether lower",
-          "ts": 1793358564,
-          "url": "https://www.coindesk.com/markets/2026/10/30/crypto-liquidations-jump-to-usd1-57-billion-as-binance-hack-sends-bitcoin-ether-lower"
-        },
-        {
-          "id": "media:https://www.coindesk.com/tech/2026/10/30/here-s-how-one-ethereum-permission-let-an-attacker-drain-usd2-5-billion-from-binance",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Here’s how an Ethereum upgrade helped drain part of Binance’s $6 billion loss",
-          "ts": 1793360116,
-          "url": "https://www.coindesk.com/tech/2026/10/30/here-s-how-one-ethereum-permission-let-an-attacker-drain-usd2-5-billion-from-binance"
-        },
-        {
-          "id": "media:https://www.coindesk.com/daybook-us/2026/10/30/here-s-how-big-bitcoin-traders-responded-after-the-binance-hack-hit",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Here's how big bitcoin traders responded after the Binance hack hit",
-          "ts": 1793361086,
-          "url": "https://www.coindesk.com/daybook-us/2026/10/30/here-s-how-big-bitcoin-traders-responded-after-the-binance-hack-hit"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/10/30/binance-arranges-usd6-34-billion-to-cover-losses-from-record-crypto-hack",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance arranges $6.34 billion to cover losses from record crypto hack",
-          "ts": 1793362382,
-          "url": "https://www.coindesk.com/business/2026/10/30/binance-arranges-usd6-34-billion-to-cover-losses-from-record-crypto-hack"
-        },
-        {
-          "id": "media:https://decrypt.co/382224/trm-and-chainalysis-tie-6-4b-binance-hack-to-north-koreas-tradertraitor",
-          "official": false,
-          "source": "Decrypt",
-          "title": "TRM and Chainalysis Tie $6.4B Binance Hack to North Korea's TraderTraitor",
-          "ts": 1793362924,
-          "url": "https://decrypt.co/382224/trm-and-chainalysis-tie-6-4b-binance-hack-to-north-koreas-tradertraitor"
-        },
-        {
-          "id": "media:https://decrypt.co/382225/morning-minute-binances-6-4b-hack-overshadows-hyperliquids-biggest-day",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Morning Minute: Binance’s $6.4B Hack Overshadows Hyperliquid’s Biggest Day",
-          "ts": 1793363490,
-          "url": "https://decrypt.co/382225/morning-minute-binances-6-4b-hack-overshadows-hyperliquids-biggest-day"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/ecosystems/2026-10-30-binance-says-it-has-6-34-billion-ready-to-cover-hack-losses-432208",
-          "official": false,
-          "source": "The Block",
-          "title": "Binance says it has $6.34 billion ready to cover hack losses",
-          "ts": 1793366096,
-          "url": "https://www.theblock.co/news/ecosystems/2026-10-30-binance-says-it-has-6-34-billion-ready-to-cover-hack-losses-432208"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/10/30/wall-street-analysts-urge-investors-to-buy-crypto-stocks-on-weakness-after-usd6-3-billion-binance-hack",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Wall Street analysts urge investors to buy crypto stocks after $6.3 billion Binance hack",
-          "ts": 1793369614,
-          "url": "https://www.coindesk.com/markets/2026/10/30/wall-street-analysts-urge-investors-to-buy-crypto-stocks-on-weakness-after-usd6-3-billion-binance-hack"
-        },
-        {
-          "id": "media:https://decrypt.co/resources/what-is-eip-7702-the-ethereum-upgrade-behind-the-6-4b-binance-hack",
-          "official": false,
-          "source": "Decrypt",
-          "title": "What is EIP-7702? The Ethereum Upgrade Behind the $6.4B Binance Hack",
-          "ts": 1793369854,
-          "url": "https://decrypt.co/resources/what-is-eip-7702-the-ethereum-upgrade-behind-the-6-4b-binance-hack"
-        },
-        {
-          "id": "media:https://decrypt.co/382236/elon-musk-cz-trade-blows-spacex-shares-binance-hack",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Elon Musk, CZ Trade Blows Over SpaceX Shares After $6.4B Binance Hack",
-          "ts": 1793377506,
-          "url": "https://decrypt.co/382236/elon-musk-cz-trade-blows-spacex-shares-binance-hack"
-        },
-        {
-          "id": "media:https://www.coindesk.com/tech/2026/10/30/binance-uncovers-wider-breach-in-usd6-3-billion-exploit-targets-sunday-withdrawal-restart",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance uncovers wider breach in $6.3 billion exploit, targets Sunday withdrawal restart",
-          "ts": 1793377877,
-          "url": "https://www.coindesk.com/tech/2026/10/30/binance-uncovers-wider-breach-in-usd6-3-billion-exploit-targets-sunday-withdrawal-restart"
-        },
-        {
-          "id": "media:https://decrypt.co/382237/binance-sets-aside-6-34b-to-cover-hack-losses-ceo-says-your-assets-are-safe",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Binance Sets Aside $6.34B to Cover Hack Losses, CEO Says 'Your Assets Are Safe'",
-          "ts": 1793378061,
-          "url": "https://decrypt.co/382237/binance-sets-aside-6-34b-to-cover-hack-losses-ceo-says-your-assets-are-safe"
-        },
-        {
-          "id": "media:https://decrypt.co/382268/secret-service-fbi-binance-hack-probe",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Secret Service, FBI Join Binance Hack Probe as Circle Freezes $823 Million",
-          "ts": 1793382626,
-          "url": "https://decrypt.co/382268/secret-service-fbi-binance-hack-probe"
-        },
-        {
-          "id": "media:https://decrypt.co/382257/binance-hack-why-bitcoin-didnt-crash",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Binance Hack: Why Bitcoin Didn't Crash Like It Did in 2018",
-          "ts": 1793385903,
-          "url": "https://decrypt.co/382257/binance-hack-why-bitcoin-didnt-crash"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/10/30/experts-divided-over-binance-hack-asset-freezes-warn-recovery-is-another-matter",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Experts divided over Binance hack asset freezes, warn recovery is another matter",
-          "ts": 1793390100,
-          "url": "https://www.coindesk.com/business/2026/10/30/experts-divided-over-binance-hack-asset-freezes-warn-recovery-is-another-matter"
-        },
-        {
-          "id": "media:https://decrypt.co/382282/crypto-hacks-buy-bitcoin-proxies-stock-market-wall-street",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Worried About Crypto Hacks? Buy Bitcoin Proxies in Stock Market Instead, Say Wall Street Firms",
-          "ts": 1793390763,
-          "url": "https://decrypt.co/382282/crypto-hacks-buy-bitcoin-proxies-stock-market-wall-street"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/regulation/2026-10-30-trump-looking-into-binance-hack-calls-grow-for-crypto-rules-432236",
-          "official": false,
-          "source": "The Block",
-          "title": "President Trump says they’re looking into Binance hack as calls grow for crypto rules",
-          "ts": 1793394363,
-          "url": "https://www.theblock.co/news/regulation/2026-10-30-trump-looking-into-binance-hack-calls-grow-for-crypto-rules-432236"
-        },
-        {
-          "id": "media:https://decrypt.co/382285/binance-hack-why-offshore-exchanges-need-us-oversight-cftc-chair",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Binance Hack Shows Why Offshore Exchanges Need US Oversight, CFTC Chair Says",
-          "ts": 1793394964,
-          "url": "https://decrypt.co/382285/binance-hack-why-offshore-exchanges-need-us-oversight-cftc-chair"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/business/2026-10-30-binance-hack-largest-crypto-hack-north-korea-432225",
-          "official": false,
-          "source": "The Block",
-          "title": "Inside the largest crypto hack on record: How attackers breached Binance for $6.3 billion",
-          "ts": 1793395223,
-          "url": "https://www.theblock.co/news/business/2026-10-30-binance-hack-largest-crypto-hack-north-korea-432225"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/10/31/bitcoin-stolen-from-binance-tops-tesla-s-holdings-and-is-over-twice-el-salvador-s-reserve",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Bitcoin stolen from Binance tops Tesla’s holdings and is over twice El Salvador’s reserve",
-          "ts": 1793422892,
-          "url": "https://www.coindesk.com/markets/2026/10/31/bitcoin-stolen-from-binance-tops-tesla-s-holdings-and-is-over-twice-el-salvador-s-reserve"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/10/31/the-usd6-3-billion-binance-hack-paradox-centralization-made-the-hack-possible-but-also-saved-usd3-billion",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "The $6.3 billion Binance hack paradox: Centralization made the hack possible, but also saved $3 billion",
-          "ts": 1793448000,
-          "url": "https://www.coindesk.com/business/2026/10/31/the-usd6-3-billion-binance-hack-paradox-centralization-made-the-hack-possible-but-also-saved-usd3-billion"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/10/31/a-nasdaq-listed-company-may-sell-usd450-million-bitcoin-citing-binance-hack-and-quantum-fears",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "A Nasdaq-listed company may sell $450 million bitcoin, citing Binance hack and quantum fears",
-          "ts": 1793450987,
-          "url": "https://www.coindesk.com/markets/2026/10/31/a-nasdaq-listed-company-may-sell-usd450-million-bitcoin-citing-binance-hack-and-quantum-fears"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/business/2026-10-31-chainalysis-says-hacker-using-offensive-agentic-techniques-accessed-its-customers-names-and-emails-432244",
-          "official": false,
-          "source": "The Block",
-          "title": "Chainalysis says hacker using ‘offensive agentic techniques’ accessed its customers’ names and emails",
-          "ts": 1793453237,
-          "url": "https://www.theblock.co/news/business/2026-10-31-chainalysis-says-hacker-using-offensive-agentic-techniques-accessed-its-customers-names-and-emails-432244"
-        },
-        {
-          "id": "media:https://decrypt.co/382306/binance-hack-everything-you-need-to-know",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Binance Hack: Everything You Need to Know About the Biggest Crypto Heist in History",
-          "ts": 1793458862,
-          "url": "https://decrypt.co/382306/binance-hack-everything-you-need-to-know"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/10/31/binance-says-it-has-replaced-90-of-stolen-crypto-after-massive-usd6-3-billion-breach",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance says it has replaced 90% of stolen crypto after massive $6.3 billion breach",
-          "ts": 1793460250,
-          "url": "https://www.coindesk.com/business/2026/10/31/binance-says-it-has-replaced-90-of-stolen-crypto-after-massive-usd6-3-billion-breach"
-        },
-        {
-          "id": "media:https://www.coindesk.com/policy/2026/10/31/fbi-confirms-north-korea-s-role-in-usd6-billion-binance-hack-asks-defi-community-to-block-btc-eth-sol-addresses",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "FBI confirms North Korea's role in $6 billion Binance hack, asks DeFi community to block BTC, ETH, SOL addresses",
-          "ts": 1793495405,
-          "url": "https://www.coindesk.com/policy/2026/10/31/fbi-confirms-north-korea-s-role-in-usd6-billion-binance-hack-asks-defi-community-to-block-btc-eth-sol-addresses"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/11/01/binance-opens-crypto-withdrawals-in-phases-starting-with-bitcoin-following-usd6-3-billion-hack",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance opens crypto withdrawals in phases starting with bitcoin following $6.3 billion hack",
-          "ts": 1793529342,
-          "url": "https://www.coindesk.com/markets/2026/11/01/binance-opens-crypto-withdrawals-in-phases-starting-with-bitcoin-following-usd6-3-billion-hack"
-        },
-        {
-          "id": "media:https://decrypt.co/382309/bitcoin-etf-investors-exits-record-binance-hack",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Bitcoin ETF Investors Head for the Exits After Record Binance Hack",
-          "ts": 1793548862,
-          "url": "https://decrypt.co/382309/bitcoin-etf-investors-exits-record-binance-hack"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/business/2026-11-01-binance-sees-3-64-billion-in-net-outflows-after-reopening-withdrawals-following-record-hack-432259",
-          "official": false,
-          "source": "The Block",
-          "title": "Binance sees $3.64 billion in net outflows after reopening withdrawals following record hack",
-          "ts": 1793550751,
-          "url": "https://www.theblock.co/news/business/2026-11-01-binance-sees-3-64-billion-in-net-outflows-after-reopening-withdrawals-following-record-hack-432259"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/defi/2026-11-01-north-korean-hackers-launder-242-million-of-binance-loot-via-tron-as-fbi-presses-thorchain-analyst-432257",
-          "official": false,
-          "source": "The Block",
-          "title": "North Korean hackers launder $242 million of Binance loot via Tron as FBI presses THORChain: analyst",
-          "ts": 1793557548,
-          "url": "https://www.theblock.co/news/defi/2026-11-01-north-korean-hackers-launder-242-million-of-binance-loot-via-tron-as-fbi-presses-thorchain-analyst-432257"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/markets/2026-11-01-spot-bitcoin-etfs-largest-four-months-following-binance-hack-432270",
-          "official": false,
-          "source": "The Block",
-          "title": "Spot bitcoin ETFs see largest daily outflows in four months following record Binance hack",
-          "ts": 1793592665,
-          "url": "https://www.theblock.co/news/markets/2026-11-01-spot-bitcoin-etfs-largest-four-months-following-binance-hack-432270"
-        },
-        {
-          "id": "media:https://www.coindesk.com/tech/2026/11/02/strangers-are-begging-the-binance-hacker-for-bitcoin-one-help-me-bro-at-a-time",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Strangers are begging the Binance hacker for bitcoin, one ‘help me bro’ at a time",
-          "ts": 1793596692,
-          "url": "https://www.coindesk.com/tech/2026/11/02/strangers-are-begging-the-binance-hacker-for-bitcoin-one-help-me-bro-at-a-time"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/11/02/bitcoin-etfs-lost-usd643-million-in-outflows-friday-and-2026-is-barely-green-now",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Bitcoin ETFs lost $643 million in outflows Friday, and 2026 is barely green now",
-          "ts": 1793602001,
-          "url": "https://www.coindesk.com/markets/2026/11/02/bitcoin-etfs-lost-usd643-million-in-outflows-friday-and-2026-is-barely-green-now"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/11/02/why-crypto-exchange-hacks-can-be-harder-to-contain-versus-global-banks",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Why stealing billions from a crypto exchange can be harder to stop than a bank theft",
-          "ts": 1793608321,
-          "url": "https://www.coindesk.com/business/2026/11/02/why-crypto-exchange-hacks-can-be-harder-to-contain-versus-global-banks"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/11/02/live-updates-binance-records-usd6-billion-outflows-after-starting-withdrawals-less-then-4-of-total-holdings",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Live updates: Binance records $6 billion outflows after starting withdrawals, less then 4% of total holdings",
-          "ts": 1793609370,
-          "url": "https://www.coindesk.com/markets/2026/11/02/live-updates-binance-records-usd6-billion-outflows-after-starting-withdrawals-less-then-4-of-total-holdings"
-        },
-        {
-          "id": "media:https://www.coindesk.com/markets/2026/11/02/binance-hack-fallout-u-s-midterms-and-jobs-report-crypto-week-ahead",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance hack fallout, U.S. midterms and jobs report: Crypto Week Ahead",
-          "ts": 1793610289,
-          "url": "https://www.coindesk.com/markets/2026/11/02/binance-hack-fallout-u-s-midterms-and-jobs-report-crypto-week-ahead"
-        },
-        {
-          "id": "media:https://decrypt.co/382316/fbi-blames-north-korea-for-6b-binance-hack-as-exchange-reopens-withdrawals",
-          "official": false,
-          "source": "Decrypt",
-          "title": "FBI Blames North Korea for $6B Binance Hack as Exchange Reopens Withdrawals",
-          "ts": 1793615779,
-          "url": "https://decrypt.co/382316/fbi-blames-north-korea-for-6b-binance-hack-as-exchange-reopens-withdrawals"
-        },
-        {
-          "id": "media:https://www.coindesk.com/tech/2026/11/02/no-proof-of-ai-in-north-korean-hackers-move-of-stolen-binance-funds-through-thousands-of-wallets",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "No proof of AI in North Korean hackers move of stolen Binance funds",
-          "ts": 1793620665,
-          "url": "https://www.coindesk.com/tech/2026/11/02/no-proof-of-ai-in-north-korean-hackers-move-of-stolen-binance-funds-through-thousands-of-wallets"
-        },
-        {
-          "id": "media:https://decrypt.co/382332/morning-minute-the-binance-hack-leads-to-mass-outflows-while-fbi-opens-probe",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Morning Minute: Binance Hack Leads to Mass Outflows While FBI Opens Probe",
-          "ts": 1793626442,
-          "url": "https://decrypt.co/382332/morning-minute-the-binance-hack-leads-to-mass-outflows-while-fbi-opens-probe"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/business/2026-11-02-bitmine-adds-8573-eth-tom-lee-flags-muted-binance-hack-reaction-432307",
-          "official": false,
-          "source": "The Block",
-          "title": "Bitmine adds 8,573 ETH as Tom Lee flags muted Binance hack reaction",
-          "ts": 1793630453,
-          "url": "https://www.theblock.co/news/business/2026-11-02-bitmine-adds-8573-eth-tom-lee-flags-muted-binance-hack-reaction-432307"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/11/02/brazil-s-mercado-bitcoin-halts-withdrawals-after-usd40-million-drained-across-10-chains",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Brazil’s Mercado Bitcoin halts withdrawals after $40 million drained across 10 chains",
-          "ts": 1793634809,
-          "url": "https://www.coindesk.com/business/2026/11/02/brazil-s-mercado-bitcoin-halts-withdrawals-after-usd40-million-drained-across-10-chains"
-        },
-        {
-          "id": "media:https://decrypt.co/382340/bitmine-buys-more-ethereum-tom-lee-binance-hack-bullish",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Bitmine Buys More Ethereum as Tom Lee Calls the Binance Hack Bullish",
-          "ts": 1793636604,
-          "url": "https://decrypt.co/382340/bitmine-buys-more-ethereum-tom-lee-binance-hack-bullish"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/business/2026-11-02-binance-zero-knowledge-proof-of-reserves-snapshot-hack-recovery-432321",
-          "official": false,
-          "source": "The Block",
-          "title": "Binance completes latest proof of reserves as it works to restore assets, withdrawals after record hack",
-          "ts": 1793638375,
-          "url": "https://www.theblock.co/news/business/2026-11-02-binance-zero-knowledge-proof-of-reserves-snapshot-hack-recovery-432321"
-        },
-        {
-          "id": "media:https://decrypt.co/382355/north-korea-laundering-binance-hack-loot-new-wallet-every-25-seconds",
-          "official": false,
-          "source": "Decrypt",
-          "title": "North Korea Is Laundering Binance Hack Loot at One New Wallet Every 25 Seconds",
-          "ts": 1793645163,
-          "url": "https://decrypt.co/382355/north-korea-laundering-binance-hack-loot-new-wallet-every-25-seconds"
-        },
-        {
-          "id": "media:https://decrypt.co/382357/tom-lee-calls-bottom-ai-stock-selloff-crypto",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Tom Lee Calls Bottom on AI Stock Selloff, Citing Tight Supply and Crypto Resilience",
-          "ts": 1793648762,
-          "url": "https://decrypt.co/382357/tom-lee-calls-bottom-ai-stock-selloff-crypto"
-        },
-        {
-          "id": "media:https://decrypt.co/382383/mystery-106-million-crypto-theft-eu-entity-binance-hack",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Mystery $106 Million Crypto Theft Hits EU Entity Days After Binance Hack",
-          "ts": 1793654163,
-          "url": "https://decrypt.co/382383/mystery-106-million-crypto-theft-eu-entity-binance-hack"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/regulation/2026-11-02-kim-jong-un-sister-rejects-fbi-claims-linking-north-korea-binance-hack-432344",
-          "official": false,
-          "source": "The Block",
-          "title": "Kim Jong-Un’s sister rejects FBI claims linking North Korea to record $6 billion Binance hack: reports",
-          "ts": 1793658366,
-          "url": "https://www.theblock.co/news/regulation/2026-11-02-kim-jong-un-sister-rejects-fbi-claims-linking-north-korea-binance-hack-432344"
-        },
-        {
-          "id": "media:https://www.coindesk.com/tech/2026/11/03/arbitrum-s-council-moved-usd30-million-of-binance-hack-funds-without-the-hacker-s-key",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Arbitrum’s council moved $30 million of Binance hack funds without the hacker’s key",
-          "ts": 1793683512,
-          "url": "https://www.coindesk.com/tech/2026/11/03/arbitrum-s-council-moved-usd30-million-of-binance-hack-funds-without-the-hacker-s-key"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/11/03/north-korea-denies-role-in-usd6-4-billion-binance-hack-after-fbi-points-to-tradertraitor",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "North Korea denies role in $6.4 billion Binance hack after FBI points to TraderTraitor",
-          "ts": 1793698832,
-          "url": "https://www.coindesk.com/business/2026/11/03/north-korea-denies-role-in-usd6-4-billion-binance-hack-after-fbi-points-to-tradertraitor"
-        },
-        {
-          "id": "media:https://decrypt.co/382394/north-korea-denies-6-3b-binance-hack-calls-fbi-finding-a-political-provocation",
-          "official": false,
-          "source": "Decrypt",
-          "title": "North Korea Denies $6.3B Binance Hack, Calls FBI Finding a 'Political Provocation'",
-          "ts": 1793701128,
-          "url": "https://decrypt.co/382394/north-korea-denies-6-3b-binance-hack-calls-fbi-finding-a-political-provocation"
-        },
-        {
-          "id": "media:https://decrypt.co/382401/binance-misses-monthly-luna-classic-burn-for-first-time-since-2023",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Binance Misses Monthly Luna Classic Burn for First Time Since 2023",
-          "ts": 1793708129,
-          "url": "https://decrypt.co/382401/binance-misses-monthly-luna-classic-burn-for-first-time-since-2023"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/11/03/binance-net-outflows-reach-usd5-3b-after-record-hack-though-ceo-cites-recovery",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance net outflows reach $5.3 billion after record hack. CEO says recovery underway",
-          "ts": 1793710648,
-          "url": "https://www.coindesk.com/business/2026/11/03/binance-net-outflows-reach-usd5-3b-after-record-hack-though-ceo-cites-recovery"
-        },
-        {
-          "id": "media:https://decrypt.co/382410/morning-minute-tom-lee-calls-the-binance-hack-bullish-for-ethereum",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Morning Minute: Tom Lee Calls the Binance Hack Bullish for Ethereum",
-          "ts": 1793711507,
-          "url": "https://decrypt.co/382410/morning-minute-tom-lee-calls-the-binance-hack-bullish-for-ethereum"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/11/03/cz-warns-of-more-ai-driven-hacks-following-binance-s-historic-usd6-4-billion-heist",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "CZ warns of more AI-driven hacks following Binance’s historic $6.3 billion heist",
-          "ts": 1793715729,
-          "url": "https://www.coindesk.com/business/2026/11/03/cz-warns-of-more-ai-driven-hacks-following-binance-s-historic-usd6-4-billion-heist"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/11/03/binance-s-usd6-3-billion-hack-began-with-a-fake-job-interview-exchange-says",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "Binance's $6.3 billion hack began with a fake job interview, and a campaign 'built over many months'",
-          "ts": 1793717599,
-          "url": "https://www.coindesk.com/business/2026/11/03/binance-s-usd6-3-billion-hack-began-with-a-fake-job-interview-exchange-says"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/business/2026-11-03-binance-hack-incident-report-north-korea-fake-job-interview-ai-tool-432406",
-          "official": false,
-          "source": "The Block",
-          "title": "Binance says hackers used fake job interview, internal AI tool in $6.3 billion breach",
-          "ts": 1793720074,
-          "url": "https://www.theblock.co/news/business/2026-11-03-binance-hack-incident-report-north-korea-fake-job-interview-ai-tool-432406"
-        },
-        {
-          "id": "media:https://www.coindesk.com/tech/2026/11/03/south-korea-s-president-says-country-needs-a-cybersecurity-czar-following-usd6-3-billion-binance-hack",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "South Korea's president says country needs a ‘cybersecurity czar’ following $6.3 billion Binance hack",
-          "ts": 1793724596,
-          "url": "https://www.coindesk.com/tech/2026/11/03/south-korea-s-president-says-country-needs-a-cybersecurity-czar-following-usd6-3-billion-binance-hack"
-        },
-        {
-          "id": "media:https://decrypt.co/382420/five-ways-north-korea-breaks-into-crypto-firms-and-how-binance-was-hacked",
-          "official": false,
-          "source": "Decrypt",
-          "title": "Five Ways North Korea Breaks Into Crypto Firms—and How Binance Was Hacked",
-          "ts": 1793727054,
-          "url": "https://decrypt.co/382420/five-ways-north-korea-breaks-into-crypto-firms-and-how-binance-was-hacked"
-        },
-        {
-          "id": "media:https://www.theblock.co/news/regulation/2026-11-03-cz-calls-for-crypto-security-alliance-ai-driven-attacks-accelerate-binance-hack-432458",
-          "official": false,
-          "source": "The Block",
-          "title": "CZ calls for crypto security alliance as AI-driven attacks accelerate after Binance hack",
-          "ts": 1793738618,
-          "url": "https://www.theblock.co/news/regulation/2026-11-03-cz-calls-for-crypto-security-alliance-ai-driven-attacks-accelerate-binance-hack-432458"
-        },
-        {
-          "id": "media:https://www.coindesk.com/business/2026/11/03/what-happens-if-north-korea-steals-wall-street-s-tokenized-assets-next",
-          "official": false,
-          "source": "CoinDesk",
-          "title": "What happens if North Korea steals Wall Street's tokenized assets next",
-          "ts": 1793746807,
-          "url": "https://www.coindesk.com/business/2026/11/03/what-happens-if-north-korea-steals-wall-street-s-tokenized-assets-next"
-        }
-      ],
-      "metrics": {
-        "estimated_impact": [
-          6300000000,
-          "USD"
-        ],
-        "frozen": [
-          3000000000,
-          "USD"
-        ],
-        "stolen": [
-          6300000000,
-          "USD"
-        ]
-      },
-      "official": true,
-      "opened": 1793375480,
-      "status": "closed",
-      "updates": [
-        {
-          "id": "binance:d3306d9dca5243548c813b605e1d1751",
-          "official": true,
-          "reasons": [
-            "피해 규모 첫 공식 수치"
-          ],
-          "sent": true,
-          "source": "binance",
-          "title": "Security Incident Update #2 (2026-10-30)",
-          "ts": 1793388814,
-          "url": "https://www.binance.com/en/support/announcement/detail/d3306d9dca5243548c813b605e1d1751"
-        },
-        {
-          "id": "binance:1fdf1f61559c401da0435895ffcccb62",
-          "official": true,
-          "reasons": [],
-          "sent": false,
-          "source": "binance",
-          "title": "Security Incident | Recovery Update #3: 90% of Stolen Assets Replenished; Proof of Reserves Snapshot Provided (2026-10-31)",
-          "ts": 1793456697,
-          "url": "https://www.binance.com/en/support/announcement/detail/1fdf1f61559c401da0435895ffcccb62"
-        },
-        {
-          "id": "binance:73911fb819b240f88b88256bdd318eda",
-          "official": true,
-          "reasons": [],
-          "sent": false,
-          "source": "binance",
-          "title": "Security Incident | Recovery Update #4: Withdrawals Resume in Phases (2026-11-01)",
-          "ts": 1793506136,
-          "url": "https://www.binance.com/en/support/announcement/detail/73911fb819b240f88b88256bdd318eda"
-        },
-        {
-          "id": "binance:185bd9a4717f44088b3be70287b8237f",
-          "official": true,
-          "reasons": [],
-          "sent": false,
-          "source": "binance",
-          "title": "Security Incident | Recovery Update #5: October 31st PoR Snapshot Now Fully Verifiable by Users as ZK Proof Generated (2026-11-02)",
-          "ts": 1793623505,
-          "url": "https://www.binance.com/en/support/announcement/detail/185bd9a4717f44088b3be70287b8237f"
-        },
-        {
-          "id": "binance:2d83c325ab6e49c6bd6c5de8803b11a6",
-          "official": true,
-          "reasons": [],
-          "sent": false,
-          "source": "binance",
-          "title": "Security Incident | Recovery Update #6: Withdrawals Reopen for More Assets (2026-11-03)",
-          "ts": 1793673627,
-          "url": "https://www.binance.com/en/support/announcement/detail/2d83c325ab6e49c6bd6c5de8803b11a6"
-        },
-        {
-          "id": "binance:e3424d3a781841eb8b507bc694c0ca3a",
-          "official": true,
-          "reasons": [
-            "정정·철회"
-          ],
-          "sent": true,
-          "source": "binance",
-          "title": "Binance Futures Updates Trading Fee Discount for TradFi Perps (2026-11-04)",
-          "ts": 1793772000,
-          "url": "https://www.binance.com/en/support/announcement/detail/e3424d3a781841eb8b507bc694c0ca3a"
-        }
-      ],
-      "withdrawal": "partial"
-    },
     "Binance:security_incident:1793826904": {
       "briefed": true,
       "closed_reason": "정정·철회",
@@ -1272,474 +546,6 @@
   },
   "liveness": {},
   "news": [
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 11:25:24 +0000",
-        "ts": 1795519524,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "The draft will now head to the legislature, where lawmakers will debate it and potentially merge it with competing proposals.",
-      "title": "South Korea’s draft crypto bill sets path for domestic ICOs while capping exchange shareholder stakes at 20%",
-      "url": "https://www.theblock.co/news/regulation/2026-11-24-south-korea-new-crypto-bill-445494"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 11:31:56 +0000",
-        "ts": 1795519916,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Bitcoin (BTC) has dropped 2.2% since midnight UTC to around $59,900, giving back Monday's jump and lagging the stock market's rebound from last week's selloff.",
-      "title": "Bitcoin hands back Monday's Nvidia-driven gains, liquidations triple",
-      "url": "https://www.coindesk.com/markets/2026/11/24/bitcoin-hands-back-monday-s-nvidia-driven-gains-liquidations-triple"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 11:53:31 +0000",
-        "ts": 1795521211,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "The Ethereum Foundation is expanding its security resources as advances in AI raise new concerns about cryptography and software security.",
-      "title": "Ethereum Foundation doubles protocol security team, calls AI a ‘more urgent risk’ than quantum",
-      "url": "https://www.theblock.co/news/ecosystems/2026-11-24-ethereum-foundation-doubles-protocol-security-team-calls-ai-a-more-urgent-risk-than-quantum-445497"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 12:36:28 +0000",
-        "ts": 1795523788,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "CoinDesk",
-      "summary": "Your day-ahead look for Nov. 24, 2026",
-      "title": "Bitcoin drops as November spot ETF outflows increase to record $4.71 billion",
-      "url": "https://www.coindesk.com/daybook-us/2026/11/24/bitcoin-drops-as-november-spot-etf-outflows-increase-to-record-usd4-71-billion"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 12:40:47 +0000",
-        "ts": 1795524047,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "Decrypt",
-      "summary": "Roughly 245,000 BTC has left almost 10,000 wallets presumed lost, undercutting a lawsuit that argues silence means abandonment.",
-      "title": "$14.7B in ‘Lost’ Bitcoin Has Moved Since 2018: Report",
-      "url": "https://decrypt.co/383854/14-7b-in-lost-bitcoin-has-moved-since-2018-report"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 12:47:40 +0000",
-        "ts": 1795524460,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "The Trump Administration could unveil tariff hikes against China, Japan, South Korea and other countries as soon as this week, according to a WSJ report.",
-      "title": "Live updates: Bitcoin pulls back below $60,000, stock rally fades, as tariffs re-enter the picture",
-      "url": "https://www.coindesk.com/tech/2026/11/24/live-updates-bitcoin-pulls-back-to-usd60-000-as-stock-rally-fails-to-budge-crypto"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 12:47:49 +0000",
-        "ts": 1795524469,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "Ansem suspects someone broke into his account on Bullpen, the trading terminal he co-founded, where the wallet's private key had been imported.",
-      "title": "Crypto trader Ansem says his wallet was hacked as $2 million in memecoins were sold",
-      "url": "https://www.coindesk.com/markets/2026/11/24/a-wallet-linked-to-popular-crypto-trader-ansem-sold-usd2-million-in-memecoins-as-his-namesake-token-cratered"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 13:07:49 +0000",
-        "ts": 1795525669,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "It was a very green Monday for most markets, but crypto couldn’t hold the pump as ETF sellers race for the exits.",
-      "title": "Morning Minute: Jensen Returns, Markets Soar (Except Crypto)",
-      "url": "https://decrypt.co/383868/morning-minute-jensen-returns-markets-soar-except-crypto"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 13:17:35 +0000",
-        "ts": 1795526255,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "BlackRock has launched and opened its HKD Digital Liquidity Fund to retail and institutional investors in Hong Kong.",
-      "title": "BlackRock opens tokenized money market fund with $100 million in assets to Hong Kong investors",
-      "url": "https://www.theblock.co/news/business/2026-11-24-blackrock-opens-tokenized-money-market-fund-with-100-million-in-assets-to-hong-kong-investors-445524"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 13:46:03 +0000",
-        "ts": 1795527963,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "Decrypt",
-      "summary": "The blockchain security firm walked officers from across Asia and the South Pacific through a real wallet-theft case at a workshop in Hanoi.",
-      "title": "CertiK Trains Interpol Investigators to Trace and Freeze Stolen Crypto",
-      "url": "https://decrypt.co/383857/certik-trains-interpol-investigators-to-trace-and-freeze-stolen-crypto"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 14:00:00 +0000",
-        "ts": 1795528800,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "Ledn's new U.S. custody account lets customers hold bitcoin, gold, stablecoins and dollars, swap with no trading fees and borrow against bitcoin without selling.",
-      "title": "Ledn brings US business onshore with account to hold, swap and borrow against bitcoin",
-      "url": "https://www.theblock.co/news/business/2026-11-24-ledn-launches-us-custody-account-bitcoin-gold-stablecoins-lending-445411"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 14:00:00 +0000",
-        "ts": 1795528800,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "Neuberger Berman's tokenized high-yield fund HINC launches on Aave Horizon, letting eligible investors borrow USDC, GHO and RLUSD against it.",
-      "title": "Neuberger Berman’s HINC fund brings high-yield credit to Aave’s institutional lending platform",
-      "url": "https://www.theblock.co/news/markets/2026-11-24-neuberger-berman-tokenized-hinc-fund-aave-horizon-collateral-445391"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 14:00:02 +0000",
-        "ts": 1795528802,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "XRP Ledger DEX order-book volume averaged 4.51M XRP a day in Q3, Evernorth says, as top accounts drove 65% of trading and RLUSD rose 74%.",
-      "title": "XRP Ledger DEX volume hits 4.51 million XRP a day in Q3 as big traders take over: Evernorth",
-      "url": "https://www.theblock.co/news/markets/2026-11-24-xrpl-dex-volume-q3-2026-evernorth-report-445395"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 14:13:03 +0000",
-        "ts": 1795529583,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "U.S. authorities say they've now helped freeze, seize or return more than $2.9 billion of the crypto stolen from Binance in October.",
-      "title": "Justice Department Moves to Forfeit $1.1B in USDC From North Korea's Binance Hack",
-      "url": "https://decrypt.co/383874/justice-department-moves-to-forfeit-1-1b-in-usdc-from-north-koreas-binance-hack"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 14:32:21 +0000",
-        "ts": 1795530741,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "The Block",
-      "summary": "BlackRock's IBIT bitcoin exchange-traded fund again led the outflows, with $509.3 million exiting the fund on Monday.",
-      "title": "Bitcoin ETFs see another $570 million in net outflows as November total nears $5 billion and BTC dips below $60K",
-      "url": "https://www.theblock.co/news/markets/2026-11-24-bitcoin-etfs-another-570-million-net-outflows-november-total-nears-5-billion-btc-dips-below-60k-445548"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 14:40:12 +0000",
-        "ts": 1795531212,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "Crypto Market Structure 101 explains how crypto markets work for beginners. It covers centralized and decentralized exchanges, trading pairs and settlement, order types, leverage and perpetual futures, market makers, key market players, and crypto fundraising.",
-      "title": "Crypto Market Structure Basics",
-      "url": "https://www.theblock.co/learn/campus/crypto-market-structure-basics-442986"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 14:40:53 +0000",
-        "ts": 1795531253,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "Token issuers would have to disclose how they plan to spend investors' money and could face criminal charges for misleading buyers.",
-      "title": "South Korea proposes ending 2017 ICO ban to boost jobs and onshore crypto investment",
-      "url": "https://www.coindesk.com/policy/2026/11/24/south-korea-proposes-ending-2017-ico-ban-to-boost-jobs-and-onshore-crypto-investment"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 15:06:32 +0000",
-        "ts": 1795532792,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "The crypto custody technology firm said it will unveil a separate subsidiary called 61st Parallel Asset Management.",
-      "title": "Anchorage Digital to unveil new asset-management subsidiary",
-      "url": "https://www.coindesk.com/business/2026/11/24/anchorage-digital-to-unveil-new-asset-management-subsidiary"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 15:27:50 +0000",
-        "ts": 1795534070,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "Nasdaq-listed BTCS sold 27,300 ETH during Friday's crypto rout to slash decentralized debt and curb collateral liquidation risk.",
-      "title": "Ethereum treasury firm BTCS sells $43.8 million in ETH to cut Aave debt, CEO says ‘we do not take this lightly’",
-      "url": "https://www.theblock.co/news/business/2026-11-24-ethereum-treasury-firm-btcs-sells-43-8-million-eth-cut-aave-debt-ceo-says-we-do-not-take-this-lightly-445562"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 16:00:25 +0000",
-        "ts": 1795536025,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Monday's tech enthusiasm is quickly fading on Tuesday, while bitcoin remains near bear-market lows.",
-      "title": "'AI trade never died': Traders see room for market recovery, but bitcoin's participation is another story",
-      "url": "https://www.coindesk.com/markets/2026/11/24/ai-trade-never-died-traders-see-room-for-market-recovery-despite-bitcoin-s-weakness"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 16:00:44 +0000",
-        "ts": 1795536044,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "Police from 11 countries worked with Binance, Coinbase and Chainalysis to follow crypto payments made to pirate TV services.",
-      "title": "Europol Traces $28M in Crypto Behind Europe's Illegal Streaming Industry",
-      "url": "https://decrypt.co/383877/europol-traces-28m-in-crypto-behind-europes-illegal-streaming-industry"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 16:45:33 +0000",
-        "ts": 1795538733,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "Europol traced more than €26 million ($28.5 million) in crypto transactions during an investigation into illegal IPTV services.",
-      "title": "Europol operation involving Binance, Coinbase and Chainalysis traces more than $28.5 million in crypto behind illegal streaming services",
-      "url": "https://www.theblock.co/news/regulation/2026-11-24-europol-operation-binance-coinbase-chainalysis-traces-28-5-million-crypto-illegal-streaming-services-446019"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 17:42:29 +0000",
-        "ts": 1795542149,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "Fear no Greed Last week was another down week, with Bitcoin now retracing its entire summer move. The Fear and Greed Index continued its downward trend, nearly dropping to single digits. Bitcoin’s price hit a local high of $87k after rising from its summer lows and has returned to the level of around $59k at […]",
-      "title": "We’ve Entered Peak FEAR; SKY Falls",
-      "url": "https://www.theblock.co/newsletters/data-and-insights/2026-11-24-weve-entered-peak-fear-sky-falls-445476"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 17:45:22 +0000",
-        "ts": 1795542322,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "Decrypt",
-      "summary": "Pons lets anyone launch a fixed-supply token on Robinhood Chain in one transaction. Here's how it works, and what its PONS token does.",
-      "title": "What Is Pons? The Robinhood Chain Meme Coin Launchpad Explained",
-      "url": "https://decrypt.co/resources/what-is-pons-the-robinhood-chain-meme-coin-launchpad-explained"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 18:16:02 +0000",
-        "ts": 1795544162,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "Fear and Greed indexes are flashing extreme fear across stocks and crypto as Nvidia’s relief rally fades, Bitcoin falls below $60,000, and investors brace for higher interest rates",
-      "title": "Wall Street and Crypto Are in 'Extreme Fear'. What's Spooking Investors?",
-      "url": "https://decrypt.co/383898/wall-street-crypto-extreme-whats-spooking-investors"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 18:35:02 +0000",
-        "ts": 1795545302,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "Krak has opened a waitlist for two U.S. credit card products, including a secured card that uses USDC as collateral.",
-      "title": "Payward’s Krak plans early 2027 launch of US credit cards with bitcoin cashback, including one secured by USDC",
-      "url": "https://www.theblock.co/news/business/2026-11-24-kraken-krak-early-2027-launch-us-credit-cards-bitcoin-cashback-usdc-collateral-445498"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 18:36:03 +0000",
-        "ts": 1795545363,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "Decrypt",
-      "summary": "The Financial Services Commission’s draft Digital Asset Act would let domestic projects sell tokens again under IPO-style disclosure rules, reversing a 2017 ban that mostly pushed Korean issuers offshore.",
-      "title": "South Korea Moves to Lift Its ICO Ban After Nearly a Decade",
-      "url": "https://decrypt.co/383905/south-korea-moves-lift-ico-ban-after-nearly-decade"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 18:55:27 +0000",
-        "ts": 1795546527,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "Decrypt",
-      "summary": "Staff guidance lets swap venues and clearinghouses count Bitcoin, Ethereum, and stablecoins toward their 12-month operating-cost buffer. Here's the catch.",
-      "title": "What the CFTC’s New Crypto Reserves Guidance Actually Allows—And What It Doesn’t",
-      "url": "https://decrypt.co/383906/cftc-new-crypto-reserves-guidance-actually-allows-what-it-doesnt"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 19:35:32 +0000",
-        "ts": 1795548932,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "Bitcoin slipped below $60,000 as realized losses nearly doubled in a week. Glassnode says the sell-off resembles past market bottoms, but another drop to $53,200 could be in the cards.",
-      "title": "Bitcoin Losses Are the Worst Since FTX. Is the Bottom Near?",
-      "url": "https://decrypt.co/383909/bitcoin-losses-worst-since-ftx-is-bottom-near"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 20:36:02 +0000",
-        "ts": 1795552562,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "The Ethereum Foundation has doubled its protocol security team and is prioritizing a cryptographic overhaul as advances in AI threaten the mathematical assumptions that keep billions in crypto safe.",
-      "title": "Ethereum Foundation Says AI Is a More Urgent Threat Than Quantum Computing",
-      "url": "https://decrypt.co/383927/ethereum-foundation-ai-more-urgent-threat-quantum-computing"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 20:53:14 +0000",
-        "ts": 1795553594,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "SEC staff said it would not recommend an enforcement action against Molecule for its utility tokens that allow people to support research.",
-      "title": "SEC staff gives Molecule no-action relief for scientific research tokens",
-      "url": "https://www.theblock.co/news/regulation/2026-11-24-sec-staff-gives-molecule-no-action-relief-scientific-research-tokens-446067"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 21:16:02 +0000",
-        "ts": 1795554962,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "Coinkite’s postmortem reveals a software random-number generator shipped in place of the hardware one for over five years, slipping past at least 15 reviews.",
-      "title": "Coldcard Bitcoin Exploit, Revisited: How a Hidden Flaw Survived Years of Audits",
-      "url": "https://decrypt.co/383930/coldcard-bitcoin-exploit-how-hidden-flaw-survived-years-audits"
-    },
-    {
-      "published": {
-        "raw": "Tue, 24 Nov 2026 22:10:45 +0000",
-        "ts": 1795558245,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "CleanSpark's annual revenue fell 25% as the bitcoin miner continues to shift toward AI infrastructure.",
-      "title": "Bitcoin miner CleanSpark swings to $987 million annual loss as BTC production declines",
-      "url": "https://www.theblock.co/news/business/2026-11-24-bitcoin-miner-cleanspark-swings-987-million-annual-loss-btc-production-declines-446061"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 04:50:08 +0000",
-        "ts": 1795582208,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "The Czech National Bank bought bitcoin a year ago as an experiment. The coin has fallen at least 40% since, and the bank's audited accounts carry it at cost rather than market value. The CNB told CoinDesk an outside custodian holds the coins.",
-      "title": "A year after buying bitcoin, Czech central bank won't say what it's worth",
-      "url": "https://www.coindesk.com/markets/2026/11/23/a-year-after-buying-bitcoin-czech-central-bank-won-t-say-what-it-s-worth"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 04:57:22 +0000",
-        "ts": 1795582642,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "Derive’s new options on Nvidia, Anthropic, stock indices and oil bring hedging tools to onchain RWA markets.",
-      "title": "Crypto traders can now hedge Nvidia, Anthropic and oil bets on Derive",
-      "url": "https://www.coindesk.com/markets/2026/11/25/crypto-traders-can-now-hedge-nvidia-and-oil-bets-on-derive"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 05:15:00 +0000",
-        "ts": 1795583700,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "The Block",
-      "summary": "In today's newsletter, bitcoin, ether gain recognition under CFTC financial requirements; Ethereum Foundation doubles security team as AI risks grow; and more.",
-      "title": "Bitcoin, ether get CFTC staff nod for expense requirements, Ethereum Foundation doubles security team, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-11-25-bitcoin-ether-cftc-staff-nod-ethereum-foundation-doubles-security-team-more-crypto-news-446074"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 06:15:08 +0000",
-        "ts": 1795587308,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "Data shows that the ten busiest accounts accounted for more than all of the exchange's quarterly growth, while trading by everyone else declined.",
-      "title": "Just 10 accounts drove all of the XRP Ledger's trading growth last quarter",
-      "url": "https://www.coindesk.com/markets/2026/11/25/ten-accounts-drove-all-of-the-xrp-ledger-s-trading-growth-last-quarter"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 06:33:10 +0000",
-        "ts": 1795588390,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "The fix would stop the computers that run Solana from wasting effort on transactions the network has already thrown out, freeing up power its recent speed upgrade didn't touch.",
-      "title": "Solana developers move to stop validators finishing work on blocks that already lost",
-      "url": "https://www.coindesk.com/tech/2026/11/25/solana-developers-move-to-stop-validators-finishing-work-on-blocks-that-already-lost"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 07:26:57 +0000",
-        "ts": 1795591617,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "The Block",
-      "summary": "Cathie Wood's Ark Invest sold its own Ark 21Shares bitcoin ETF on Tuesday amid a broader crypto market downturn.",
-      "title": "Ark sells $6.8 million in its own bitcoin ETF as BTC dips below $59,000",
-      "url": "https://www.theblock.co/news/business/2026-11-25-ark-sells-own-bitcoin-btc-dips-446109"
-    },
     {
       "published": {
         "raw": "Wed, 25 Nov 2026 08:35:47 +0000",
@@ -4571,6 +3377,498 @@
       "summary": "Investors have two more tax-free years and a new rule letting them carry annual net losses forward for three years once the 22% levy takes effect in 2029.",
       "title": "South Korea delays crypto income tax for fourth time",
       "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 11:28:20 +0000",
+        "ts": 1796297300,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.",
+      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+      "url": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 11:48:26 +0000",
+        "ts": 1796298506,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow.",
+      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 12:21:24 +0000",
+        "ts": 1796300484,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Analysts urged Bitcoin developers to swiftly agree on how to upgrade the network against future quantum attacks.",
+      "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
+      "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 12:38:49 +0000",
+        "ts": 1796301529,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "Your day-ahead look for Dec. 3, 2026",
+      "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 13:19:41 +0000",
+        "ts": 1796303981,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography.",
+      "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+      "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 13:45:02 +0000",
+        "ts": 1796305502,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "CoinDesk",
+      "summary": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 13:52:44 +0000",
+        "ts": 1796305964,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "Decrypt",
+      "summary": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
+      "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+      "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 14:00:00 +0000",
+        "ts": 1796306400,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "CoinDesk",
+      "summary": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
+      "title": "Sequoia backs new crypto trading tech platform Twilight",
+      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 14:00:00 +0000",
+        "ts": 1796306400,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "The Block",
+      "summary": "Lido has launched a lending platform that aims to stop users from borrowing against stolen crypto and address liquidity risks.",
+      "title": "Lido expands into lending with checks for stolen crypto collateral",
+      "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 14:01:03 +0000",
+        "ts": 1796306463,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "Decrypt",
+      "summary": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network.",
+      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+      "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 14:05:02 +0000",
+        "ts": 1796306702,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "The Block",
+      "summary": "Wintermute is expanding its role in tokenized equities with 24/7 minting and redemption through Alpaca's trading infrastructure.",
+      "title": "Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7",
+      "url": "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 14:32:11 +0000",
+        "ts": 1796308331,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders.",
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 14:49:09 +0000",
+        "ts": 1796309349,
+        "tz_assumed": false
+      },
+      "score": 3,
+      "source": "The Block",
+      "summary": "Crypto equities fell sharply as bitcoin touched its realized price for the first time since March 2023 amid cryptography concerns.",
+      "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
+      "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 15:17:46 +0000",
+        "ts": 1796311066,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "The Block",
+      "summary": "BlackRock's new blockchain paper said token investors need to account for fees and supply, alongside adoption.",
+      "title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 15:26:36 +0000",
+        "ts": 1796311596,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
+      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+      "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 15:43:24 +0000",
+        "ts": 1796312604,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "The Block",
+      "summary": "William Blair initiated Figure at Outperform, citing its Provenance blockchain, Connect channel growth and a 40% discount to fintech peers.",
+      "title": "Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation",
+      "url": "https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 16:00:00 +0000",
+        "ts": 1796313600,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 16:00:00 +0000",
+        "ts": 1796313600,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "OKXICE Opens for Trading OKXICE, the JV between OKX and Intercontinental Exchange, opened round-the-clock trading of tokenized U.S. stocks to eligible U.S. investors on Nov 23. Six stocks are currently live with another 113 confirmed for a phased rollout. Each token is backed one for one by a real share and has dividend and voting […]",
+      "title": "Tokenized Gold Keeps Adding Ounces as the Price Falls",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 16:30:00 +0000",
+        "ts": 1796315400,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Starknet would continue to run its apps, with STRK serving as the only token across both layers.",
+      "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 16:31:02 +0000",
+        "ts": 1796315462,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "Decrypt",
+      "summary": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
+      "title": "This Week, Crypto Remembered What Its Name Means",
+      "url": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 16:58:47 +0000",
+        "ts": 1796317127,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate at levels not seen since the FTX collapse.",
+      "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+      "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 17:03:38 +0000",
+        "ts": 1796317418,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 17:50:49 +0000",
+        "ts": 1796320249,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities.",
+      "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+      "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 17:56:30 +0000",
+        "ts": 1796320590,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Bitcoin fell 15% after an NSA post-quantum cryptography warning. Saylor, CZ, the Winklevoss twins say it's a call to prepare, not a breach.",
+      "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 18:04:54 +0000",
+        "ts": 1796321094,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do with advances in AI.",
+      "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+      "url": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 18:27:37 +0000",
+        "ts": 1796322457,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "CoinDesk",
+      "summary": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
+      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+      "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 18:36:02 +0000",
+        "ts": 1796322962,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "Decrypt",
+      "summary": "Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight.",
+      "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+      "url": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 19:38:02 +0000",
+        "ts": 1796326682,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
+      "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+      "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 20:12:56 +0000",
+        "ts": 1796328776,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "The Block",
+      "summary": "The CFTC is stepping in to regulate prediction markets, once again, to protect bettors from dishonest marketing.",
+      "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
+      "url": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 20:25:42 +0000",
+        "ts": 1796329542,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Major blockchain networks are speeding up efforts to protect their users and assets from AI-driven cryptographic threats.",
+      "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 20:36:28 +0000",
+        "ts": 1796330188,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "Zakura’s proposed “Bonsai” signature scheme, which developers reached broad consensus to deploy in December, sent ZEC up 17% even as Bitcoin plunged to a multi-year low on the same quantum fears.",
+      "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+      "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 20:46:17 +0000",
+        "ts": 1796330777,
+        "tz_assumed": false
+      },
+      "score": 3,
+      "source": "The Block",
+      "summary": "JPMorgan said short covering and signs of easing ETF outflows could help bitcoin and gold recover in the near term.",
+      "title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
+      "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 21:16:02 +0000",
+        "ts": 1796332562,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
+      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+      "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 21:42:27 +0000",
+        "ts": 1796334147,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
+    },
+    {
+      "published": {
+        "raw": "Thu, 03 Dec 2026 22:13:44 +0000",
+        "ts": 1796336024,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
+      "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
+      "url": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 04:16:22 +0000",
+        "ts": 1796357782,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 04:53:55 +0000",
+        "ts": 1796360035,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
+      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+      "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 06:00:00 +0000",
+        "ts": 1796364000,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
+      "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 06:05:43 +0000",
+        "ts": 1796364343,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or accessing a wallet.",
+      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+      "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 06:48:07 +0000",
+        "ts": 1796366887,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "Bitcoin’s volatility premium over gold has surged to its widest level since April 2025 as traders price in an unproven quantum risk.",
+      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+      "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 07:25:25 +0000",
+        "ts": 1796369125,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
+      "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
     }
   ],
   "seen": {
@@ -4692,7 +3990,8 @@
       "binance:5f2cc058fe394433a86dc8fd57dcafd9",
       "binance:132fa53e22364ae894398952b56e779e",
       "binance:9d581e30913a49088a2548fc81ca66f0",
-      "binance:54edde2b27e0413dafaa7048a7cd593d"
+      "binance:54edde2b27e0413dafaa7048a7cd593d",
+      "binance:6ab41ea45eef46a1937afc9d2f0b3939"
     ],
     "bybit": [
       "bybit:9996",
@@ -4908,7 +4207,12 @@
       "bybit:10229",
       "bybit:10230",
       "bybit:10231",
-      "bybit:10232"
+      "bybit:10232",
+      "bybit:10233",
+      "bybit:10234",
+      "bybit:10235",
+      "bybit:10236",
+      "bybit:10237"
     ],
     "kraken-blog": [
       "kraken-blog:https://blog.kraken.com/kraken-vip/three-nights-in-jackson-hole",
@@ -4940,53 +4244,10 @@
       "kraken-blog:https://blog.kraken.com/product/asset-listings/xten-is-available-for-trading",
       "kraken-blog:https://blog.kraken.com/product/promotions/bstocks-for-xstocks-exchange-bonus",
       "kraken-blog:https://blog.kraken.com/product/promotions/win-a-signed-atlassian-williams-f1-team-car-replica-halo",
-      "kraken-blog:https://blog.kraken.com/product/promotions/50k-kraken-prop-holiday-sweepstakes"
+      "kraken-blog:https://blog.kraken.com/product/promotions/50k-kraken-prop-holiday-sweepstakes",
+      "kraken-blog:https://blog.kraken.com/product/promotions/apac-trading-challenge-vip-concert-tickets-10000-usdg"
     ],
     "media": [
-      "media:https://www.coindesk.com/markets/2026/11/08/these-finland-homes-get-free-heat-from-bitcoin-miners-as-long-as-btc-stays-above-usd70-000",
-      "media:https://decrypt.co/382761/bitcoin-developer-quantum-landmines-losing-bet",
-      "media:https://www.theblock.co/news/ecosystems/2026-11-08-vitalik-buterin-says-eth-should-be-valued-as-a-store-of-value-not-a-fee-burning-token-436022",
-      "media:https://www.theblock.co/news/defi/2026-11-08-web3auth-says-it-frontran-hackers-by-moving-5-6-million-out-of-exposed-keplr-wallets-436029",
-      "media:https://www.coindesk.com/business/2026/11/08/stablecoin-growth-has-stalled-the-payments-boom-hasn-t",
-      "media:https://www.coindesk.com/policy/2026/11/08/what-the-election-results-mean-for-crypto-state-of-crypto",
-      "media:https://www.theblock.co/news/defi/2026-11-08-onchain-data-casts-doubt-on-insider-trading-theory-in-nyts-suspicious-election-betting-story-436034",
-      "media:https://www.theblock.co/learn/ecosystems/what-is-zcash-zec-435779",
-      "media:https://www.coindesk.com/markets/2026/11/09/bitcoin-drops-then-pops-as-nvidia-cheating-scandal-and-failed-iran-talks-trigger-volatility",
-      "media:https://www.theblock.co/news/defi/2026-11-08-nvidia-perps-slide-jensen-huang-436047",
-      "media:https://www.coindesk.com/tech/2026/11/09/binance-s-bitcoin-mining-pool-finds-just-one-block-in-a-week-as-shutdown-nears",
-      "media:https://www.coindesk.com/tech/2026/11/09/two-rival-ethereum-proposals-aim-to-stop-glamsterdam-breaking-old-contracts",
-      "media:https://www.coindesk.com/tech/2026/11/09/solana-moves-to-scrap-the-transaction-feature-used-in-the-usd270-million-drift-hack",
-      "media:https://www.coindesk.com/markets/2026/11/09/spacex-proposes-a-usd24-billion-texas-supercomputer-worth-17-times-its-bitcoin-pile",
-      "media:https://www.theblock.co/news/defi/2026-11-09-zama-spin-off-raycash-launches-confidential-stablecoin-payments-private-yield-ethereum-435909",
-      "media:https://www.coindesk.com/markets/2026/11/09/u-s-inflation-corporate-earnings-crypto-week-ahead",
-      "media:https://decrypt.co/382793/nvidia-board-investigates-jensen-huang-after-report-he-was-target-of-chinese-spy-effort",
-      "media:https://www.coindesk.com/policy/2026/11/09/coinbase-gets-full-u-s-trust-charter-from-federal-banking-regulator",
-      "media:https://www.theblock.co/news/business/2026-11-09-trump-says-he-knows-nothing-about-uae-linked-investment-in-his-crypto-firm-436079",
-      "media:https://www.theblock.co/news/business/2026-11-09-crypto-friendly-robinhood-brings-us-ipo-access-to-uk-retail-investors-436089",
-      "media:https://www.coindesk.com/tech/2026/11/09/live-news-nvidia-slides-on-ceo-allegations-as-bitcoin-hovers-just-above-its-200-day-average",
-      "media:https://www.coindesk.com/tech/2026/11/09/zcash-developers-want-20-second-blocks-just-days-after-major-speed-upgrade",
-      "media:https://decrypt.co/382813/trump-says-he-knows-nothing-about-world-liberty-financial-as-he-defends-uae-ties",
-      "media:https://www.coindesk.com/markets/2026/11/09/tech-selloff-weighs-on-crypto-majors",
-      "media:https://decrypt.co/382816/coinbase-joins-circle-ripple-with-final-occ-approval-for-federal-trust-bank-charter",
-      "media:https://www.coindesk.com/daybook-us/2026/11/09/bitcoin-bulls-can-t-rely-on-etf-flows",
-      "media:https://www.theblock.co/news/defi/2026-11-09-formation-tokenized-securities-solana-436060",
-      "media:https://www.coindesk.com/business/2026/11/09/trump-says-he-knows-nothing-about-world-liberty-s-uae-ties-as-justin-sun-challenges-filings",
-      "media:https://www.coindesk.com/business/2026/11/06/solana-lset-for-its-first-tokenized-stock-venue-under-sec-framework-listing-galaxy",
-      "media:https://decrypt.co/382697/microsoft-backed-space-and-time-launches-platform-to-let-ai-agents-verify-private-data",
-      "media:https://www.theblock.co/news/markets/2026-11-09-bitcoin-loses-50-week-moving-average-as-24-hour-crypto-long-liquidations-top-1-billion-436102",
-      "media:https://www.theblock.co/news/business/2026-11-09-connecting-the-dots-michael-saylor-strategy-bitcoin-436094",
-      "media:https://decrypt.co/382820/strategy-buys-82m-in-bitcoin-buys-back-188m-of-strc",
-      "media:https://www.coindesk.com/business/2026/11/09/nyse-picks-avalanche-to-settle-tokenized-stocks-amid-wall-street-s-blockchain-race",
-      "media:https://www.theblock.co/news/business/2026-11-09-nyse-settle-tokenized-stocks-avalanche-planned-24-7-market-436208",
-      "media:https://www.theblock.co/news/business/2026-11-09-tom-lee-bitmine-nears-ethereum-supply-target-20-million-eth-tokenization-ai-supercycle-436219",
-      "media:https://www.coindesk.com/business/2026/11/09/north-korean-hackers-are-creating-memecoins-to-wash-loot-from-usd6-3-billion-binance-hack",
-      "media:https://www.theblock.co/news/regulation/2026-11-09-river-markets-prediction-market-prime-brokerage-cftc-fcm-registration-436266",
-      "media:https://www.coindesk.com/markets/2026/11/09/google-s-ai-chip-push-adds-more-pressure-on-nvidia",
-      "media:https://www.theblock.co/news/markets/2026-11-09-sharplink-q3-2026-earnings-net-income-eth-holdings-436459",
-      "media:https://decrypt.co/382833/nyse-avalanche-settle-tokenized-stock-platform",
-      "media:https://www.theblock.co/news/ecosystems/2026-11-09-binance-hack-launderers-mint-homemade-elon-musk-animal-memecoins-move-stolen-funds-elliptic-436440",
-      "media:https://www.theblock.co/news/business/2026-11-09-coinbase-pnc-bank-expand-partnership-with-usdc-payments-corporate-clients-436466",
-      "media:https://www.theblock.co/news/markets/2026-11-09-stonex-sees-upside-bullish-equiniti-deal-opens-tokenization-market-436464",
       "media:https://www.coindesk.com/tech/2026/11/09/a-bitcoin-block-just-neared-a-2015-transaction-record-but-paid-only-usd180-in-fees",
       "media:https://decrypt.co/382854/tom-lee-bitmine-adds-20m-ethereum-vitalik-eth-money",
       "media:https://decrypt.co/382837/vitalik-buterin-moves-on-from-ultrasound-money-says-eths-value-is-stability",
@@ -5942,7 +5203,51 @@
       "media:https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
       "media:https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
       "media:https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
-      "media:https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time"
+      "media:https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+      "media:https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
+      "media:https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+      "media:https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+      "media:https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+      "media:https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+      "media:https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+      "media:https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "media:https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+      "media:https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+      "media:https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+      "media:https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+      "media:https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634",
+      "media:https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+      "media:https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+      "media:https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667",
+      "media:https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+      "media:https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670",
+      "media:https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "media:https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304",
+      "media:https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
+      "media:https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+      "media:https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
+      "media:https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+      "media:https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "media:https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+      "media:https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+      "media:https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+      "media:https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "media:https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+      "media:https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+      "media:https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+      "media:https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+      "media:https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+      "media:https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+      "media:https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+      "media:https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "media:https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+      "media:https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+      "media:https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "media:https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+      "media:https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+      "media:https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+      "media:https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+      "media:https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
     ],
     "okx": [
       "okx:okx-will-launch-re-usd-for-spot-trading",
@@ -6549,7 +5854,10 @@
       "status:kraken:43n8s97kz3bq:fjhlgbnfhfzv",
       "status:kraken:x13pv7rw7tj9:752b54gzpc9d",
       "status:kraken:x13pv7rw7tj9:p2ts2fhmv6zg",
-      "status:kraken:x13pv7rw7tj9:2ymkfb0jqx7d"
+      "status:kraken:x13pv7rw7tj9:2ymkfb0jqx7d",
+      "status:kraken:rcyhl2cts1n6:9tyys9rtc12s",
+      "status:kraken:rcyhl2cts1n6:4mr2n1px9zcp",
+      "status:kraken:43n8s97kz3bq:h9q8tkxc83tx"
     ],
     "status:solana": [
       "status:solana:3cvfj59zzrgs:j8mfqt6lj9nk",
