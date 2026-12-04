@@ -1,13 +1,6 @@
 {
   "briefings": [
     {
-      "id": "fu:binance:e3424d3a781841eb8b507bc694c0ca3a",
-      "incident": "Binance:security_incident:1793375480",
-      "kind": "followup",
-      "summary": "후속 브리핑: Binance 보안 사고 (정정·철회)",
-      "ts": 1793772254
-    },
-    {
       "id": "ev:Binance:security_incident:1793826904",
       "incident": "Binance:security_incident:1793826904",
       "kind": "event",
@@ -139,28 +132,35 @@
       "kind": "drawdown",
       "summary": "하락 브리핑(시장 전반): BTC −30%, SOL −30%",
       "ts": 1796296892
+    },
+    {
+      "id": "dd-2026120423-BTC4-ETH4-SOL4-XRP4",
+      "incident": null,
+      "kind": "drawdown",
+      "summary": "하락 브리핑(시장 전반): BTC −40%, ETH −40%, SOL −40%, XRP −40%",
+      "ts": 1796428189
     }
   ],
   "coins": {
     "BTC": {
-      "anchor_high": "80880.8",
-      "anchor_time": 1793829600,
-      "level": 3
+      "anchor_high": "80838.32",
+      "anchor_time": 1793840400,
+      "level": 4
     },
     "ETH": {
-      "anchor_high": "2442.25",
-      "anchor_time": 1793829600,
-      "level": 3
+      "anchor_high": "2434.5",
+      "anchor_time": 1793847600,
+      "level": 4
     },
     "SOL": {
       "anchor_high": "97.01",
       "anchor_time": 1793847600,
-      "level": 3
+      "level": 4
     },
     "XRP": {
       "anchor_high": "1.3258",
       "anchor_time": 1793865600,
-      "level": 3
+      "level": 4
     }
   },
   "depeg": {},
@@ -546,138 +546,6 @@
   },
   "liveness": {},
   "news": [
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 17:16:02 +0000",
-        "ts": 1795626962,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "London’s High Court entered a default judgment against Vivek Kumar Sen and Zamyang Sherpa after they failed to respond, though damages, which X estimates at over £207,000, won’t be set until a later hearing.",
-      "title": "Elon Musk’s X Wins Court Judgment Against Alleged Bitcoin Bot Farm Operators",
-      "url": "https://decrypt.co/383985/elon-musk-x-court-judgment-bitcoin-bot-farm-operators"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 17:26:55 +0000",
-        "ts": 1795627615,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "The crypto market cap fell to its lowest since September 2024 as stocks slid and U.S. inflation picked up.",
-      "title": "Bitcoin falls below $58,000 as CoinShares’ Butterfill sees ‘tail end of the bear market’",
-      "url": "https://www.theblock.co/news/markets/2026-11-25-bitcoin-falls-below-58000-coinshares-butterfill-sees-tail-end-bear-market-446678"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 17:38:33 +0000",
-        "ts": 1795628313,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Crypto sentiment is near rock bottom, but Galaxy sees room for a deeper slide and even longtime crypto bulls are wary of buying amid fears of AI and quantum computing.",
-      "title": "'This time actually seems different': Crypto veterans brace for more pain as bitcoin tumbles",
-      "url": "https://www.coindesk.com/markets/2026/11/25/this-time-actually-seems-different-crypto-veterans-brace-for-more-pain-as-bitcoin-tumbles"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 18:00:13 +0000",
-        "ts": 1795629613,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "Nvidia agreed to a $290M settlement over claims it misled investors about crypto mining demand driving 2017–18 gaming GPU sales.",
-      "title": "Nvidia agrees to $290 million settlement over crypto mining disclosures amid Jensen Huang turmoil",
-      "url": "https://www.theblock.co/news/regulation/2026-11-25-nvidia-290-million-settlement-crypto-mining-class-action-446709"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 18:05:18 +0000",
-        "ts": 1795629918,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "Following President Trump’s directive to crack down on fraud, the Justice Department announced what it called its “largest-ever crackdown.\"",
-      "title": "Justice Department takes aim at billions in crypto fraud proceeds in historic ‘largest ever crackdown’",
-      "url": "https://www.theblock.co/news/regulation/2026-11-25-justice-department-takes-aim-billions-crypto-fraud-proceeds-largest-ever-crackdown-446711"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 18:24:47 +0000",
-        "ts": 1795631087,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "The government opposed the measures citing existing EU data-sharing rules and non-legal tender status, leaving the 2027 budget open.",
-      "title": "French Senate blocks new crypto tax and wallet list critics called a kidnapping risk",
-      "url": "https://www.coindesk.com/business/2026/11/25/french-senate-blocks-new-crypto-tax-and-wallet-list-critics-called-a-kidnapping-risk"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 19:28:54 +0000",
-        "ts": 1795634934,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "The proposed cash settlement would resolve a shareholder suit alleging the chipmaker hid how much of its 2017-2018 gaming revenue came from crypto miners.",
-      "title": "Nvidia to Pay $290 Million to Settle Long-Running Crypto Mining Revenue Lawsuit",
-      "url": "https://decrypt.co/383994/nvidia-290-million-settle-crypto-mining-disclosure-lawsuit"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 19:32:42 +0000",
-        "ts": 1795635162,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "Fidelity has filed with the U.S. Securities and Exchange Commission to launch a spot Chainlink exchange-traded fund.",
-      "title": "Fidelity files for spot Chainlink ETF with planned Nasdaq listing",
-      "url": "https://www.theblock.co/news/business/2026-11-25-fidelity-chainlink-etf-nasdaq-listing-446735"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 19:37:10 +0000",
-        "ts": 1795635430,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "Braiins warns that an attacker is redirecting miners' compute power to steal bitcoin mining rewards.",
-      "title": "Bitcoin miners hit by hashrate hijacking attack exploiting unencrypted connections",
-      "url": "https://www.theblock.co/news/ecosystems/2026-11-25-bitcoin-miners-hit-hashrate-hijacking-attack-exploiting-unencrypted-connections-446723"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 20:36:03 +0000",
-        "ts": 1795638963,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "Braiins says an attacker exploited the unencrypted Stratum V1 protocol and internet route hijacking to impersonate mining pools, striking over 1,000 sites in a single second.",
-      "title": "Another Bitcoin Mining Firm Flags 'Hashrate Hijacking' Attacks That Reroute Rewards",
-      "url": "https://decrypt.co/383999/another-bitcoin-mining-firm-hashrate-hijacking-attacks"
-    },
-    {
-      "published": {
-        "raw": "Wed, 25 Nov 2026 22:20:02 +0000",
-        "ts": 1795645202,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "Sens. Warren and Van Hollen sent two letters to SEC Chair Atkins demanding he rescind the innovation exemption and Regulation Crypto.",
-      "title": "Sens. Warren, Van Hollen lead push to scrap SEC’s Regulation Crypto and innovation exemption",
-      "url": "https://www.theblock.co/news/regulation/2026-11-25-warren-van-hollen-lead-push-scrap-sec-regulation-crypto-innovation-exemption-446756"
-    },
     {
       "published": {
         "raw": "Thu, 26 Nov 2026 02:22:43 +0000",
@@ -3788,6 +3656,18 @@
     },
     {
       "published": {
+        "raw": "Fri, 04 Dec 2026 16:40:07 +0000",
+        "ts": 1796402407,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
+      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
+    },
+    {
+      "published": {
         "raw": "Fri, 04 Dec 2026 16:49:11 +0000",
         "ts": 1796402951,
         "tz_assumed": false
@@ -3797,6 +3677,210 @@
       "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming.",
       "title": "CFTC moves to cement sports betting oversight with public interest rule",
       "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 16:57:10 +0000",
+        "ts": 1796403430,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algorithm.",
+      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+      "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 17:11:04 +0000",
+        "ts": 1796404264,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "CoinDesk",
+      "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
+      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 17:36:03 +0000",
+        "ts": 1796405763,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
+      "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+      "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 18:15:47 +0000",
+        "ts": 1796408147,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 18:22:11 +0000",
+        "ts": 1796408531,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
+      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 18:44:59 +0000",
+        "ts": 1796409899,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
+      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 19:15:59 +0000",
+        "ts": 1796411759,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 19:40:40 +0000",
+        "ts": 1796413240,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "The Block",
+      "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
+      "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 20:06:06 +0000",
+        "ts": 1796414766,
+        "tz_assumed": false
+      },
+      "score": 4,
+      "source": "Decrypt",
+      "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
+      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 20:22:40 +0000",
+        "ts": 1796415760,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
+      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 20:37:43 +0000",
+        "ts": 1796416663,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Democrats are urging the Trump administration’s top banking regulator to consider revoking World Liberty Financial’s bank charter.",
+      "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 21:05:03 +0000",
+        "ts": 1796418303,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "Decrypt",
+      "summary": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred.",
+      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 21:46:45 +0000",
+        "ts": 1796420805,
+        "tz_assumed": false
+      },
+      "score": 1,
+      "source": "The Block",
+      "summary": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid.",
+      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 22:06:02 +0000",
+        "ts": 1796421962,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
+      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 22:13:31 +0000",
+        "ts": 1796422411,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
+      "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 22:50:41 +0000",
+        "ts": 1796424641,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
+      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 23:08:22 +0000",
+        "ts": 1796425702,
+        "tz_assumed": false
+      },
+      "score": 3,
+      "source": "CoinDesk",
+      "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
+      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
     }
   ],
   "seen": {
@@ -4181,27 +4265,10 @@
       "kraken-blog:https://blog.kraken.com/product/promotions/win-a-signed-atlassian-williams-f1-team-car-replica-halo",
       "kraken-blog:https://blog.kraken.com/product/promotions/50k-kraken-prop-holiday-sweepstakes",
       "kraken-blog:https://blog.kraken.com/product/promotions/apac-trading-challenge-vip-concert-tickets-10000-usdg",
-      "kraken-blog:https://blog.kraken.com/product/promotions/stock-perps-live-on-kraken-pro-trade-with-leverage-even-after-4pm"
+      "kraken-blog:https://blog.kraken.com/product/promotions/stock-perps-live-on-kraken-pro-trade-with-leverage-even-after-4pm",
+      "kraken-blog:https://blog.kraken.com/product/kraken-prime/kraken-prime-to-add-federally-chartered-custody-through-payward-national-trust-company"
     ],
     "media": [
-      "media:https://www.coindesk.com/policy/2026/11/10/coinbase-kalshi-kraken-parent-back-cftc-in-legal-fight-over-stock-perpetual-futures",
-      "media:https://www.theblock.co/news/ecosystems/2026-11-10-walt-standalone-crypto-trading-app-436981",
-      "media:https://www.coindesk.com/business/2026/11/10/the-crypto-wallet-that-grew-up-inside-telegram-is-striking-out-on-its-own",
-      "media:https://www.theblock.co/news/defi/2026-11-10-near-ai-security-breach-437002",
-      "media:https://www.theblock.co/news/business/2026-11-10-ark-invest-trims-block-bullish-holdings-437003",
-      "media:https://decrypt.co/382910/tough-questions-ahead-warren-targets-prediction-markets-trump-crypto-as-banking-chair",
-      "media:https://www.coindesk.com/markets/2026/11/10/live-news-traders-price-in-fed-rate-hike-for-december-as-bitcoin-and-gold-retreat",
-      "media:https://www.coindesk.com/markets/2026/11/10/bitcoin-slips-before-u-s-inflation-report-as-traders-price-in-fed-rate-increase",
-      "media:https://www.theblock.co/news/business/2026-11-10-exodus-shares-rise-10-ahead-of-q3-earnings-showing-7-revenue-growth-8-3-million-loss-437012",
-      "media:https://www.coindesk.com/markets/2026/11/10/bitcoin-lags-stock-rebound-in-advance-of-u-s-inflation-report",
-      "media:https://decrypt.co/382913/nvidia-jensen-huang-sued-by-shareholders-over-alleged-ties-to-suspected-chinese-spy",
-      "media:https://www.theblock.co/news/business/2026-11-10-hive-reports-79-million-quarterly-net-loss-as-bitcoin-mining-revenue-falls-and-ai-business-grows-437177",
-      "media:https://decrypt.co/382926/binance-halts-mexc-transfers-as-fincen-cuts-exchange-off-from-us-financial-system",
-      "media:https://www.coindesk.com/daybook-us/2026/11/10/bitcoin-breaks-with-stocks-declines-as-etf-outflows-mount-mara-sells-holdings",
-      "media:https://www.coindesk.com/business/2026/11/09/ripple-prime-head-marc-asch-to-step-down-noel-kimmel-named-successor",
-      "media:https://decrypt.co/382928/binance-warns-of-apple-ios-flaw-that-could-expose-iphone-users-private-keys",
-      "media:https://decrypt.co/382931/morning-minute-vitalik-recasts-eth-as-a-store-of-value",
-      "media:https://www.coindesk.com/markets/2026/11/10/u-s-cpi-rose-stronger-than-expected-0-4-in-october-core-rate-rose-0-3",
       "media:https://www.theblock.co/news/business/2026-11-10-etoros-q3-profit-plunges-74-as-weaker-crypto-trading-weighs-on-earnings-437192",
       "media:https://www.coindesk.com/opinion/2026/11/10/will-stablecoins-survive-once-the-banks-catch-up",
       "media:https://www.theblock.co/news/ecosystems/2026-11-10-visa-monad-stablecoin-settlement-network-437201",
@@ -5183,7 +5250,25 @@
       "media:https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
       "media:https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
       "media:https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
-      "media:https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651"
+      "media:https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
+      "media:https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+      "media:https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+      "media:https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+      "media:https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+      "media:https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "media:https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+      "media:https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+      "media:https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+      "media:https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+      "media:https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+      "media:https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+      "media:https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+      "media:https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+      "media:https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+      "media:https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+      "media:https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+      "media:https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+      "media:https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
     ],
     "okx": [
       "okx:okx-will-launch-re-usd-for-spot-trading",
@@ -5892,7 +5977,8 @@
     "dd-2026112810-SOL3",
     "dd-2026112900-XRP3",
     "weekly-2026-11-30",
-    "dd-2026120311-BTC3-SOL3"
+    "dd-2026120311-BTC3-SOL3",
+    "dd-2026120423-BTC4-ETH4-SOL4-XRP4"
   ],
   "sources": {
     "ai:claude": {
