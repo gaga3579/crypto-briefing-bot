@@ -143,18 +143,18 @@
   ],
   "coins": {
     "BTC": {
-      "anchor_high": "80838.32",
-      "anchor_time": 1793840400,
+      "anchor_high": "80568.24",
+      "anchor_time": 1793865600,
       "level": 4
     },
     "ETH": {
-      "anchor_high": "2434.5",
-      "anchor_time": 1793847600,
+      "anchor_high": "2424.96",
+      "anchor_time": 1793865600,
       "level": 4
     },
     "SOL": {
-      "anchor_high": "97.01",
-      "anchor_time": 1793847600,
+      "anchor_high": "97",
+      "anchor_time": 1793865600,
       "level": 4
     },
     "XRP": {
@@ -546,102 +546,6 @@
   },
   "liveness": {},
   "news": [
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 02:22:43 +0000",
-        "ts": 1795659763,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "Zero uses ZK proofs to separate execution from verification, removing a layer of redundancy by leaving validators to only verify the proofs.",
-      "title": "LayerZero adds Samsung Card, Kakao Pay, ZAN as validators for upcoming Zero blockchain",
-      "url": "https://www.theblock.co/news/business/2026-11-25-layerzero-kakaopay-samsung-446770"
-    },
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 03:03:01 +0000",
-        "ts": 1795662181,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "The Block",
-      "summary": "The current 119th Congress is expected to adjourn in the coming weeks, leaving little time for full passage before the session ends.",
-      "title": "House Committee advances Strategic Bitcoin Reserve bill with narrow path to passage",
-      "url": "https://www.theblock.co/news/regulation/2026-11-25-house-committee-advances-strategic-bitcoin-reserve-bill-446778"
-    },
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 04:46:01 +0000",
-        "ts": 1795668361,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "A bill to codify Trump’s Strategic Bitcoin Reserve has cleared committee and is eligible for a House vote, but it faces a tight deadline.",
-      "title": "Bill to lock up U.S. government bitcoin for 20 years advances to full House",
-      "url": "https://www.coindesk.com/policy/2026/11/26/strategic-bitcoin-reserve-bill-to-lock-up-u-s-government-held-bitcoin-for-20-years-goes-to-full-house"
-    },
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 05:16:11 +0000",
-        "ts": 1795670171,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "Galaxy now treats a daily close below $58,525, the June 30 closing low, as the start of a move toward a materially lower low.",
-      "title": "Galaxy walks back bitcoin’s June-bottom call, warns of deeper losses below $58,525",
-      "url": "https://www.theblock.co/news/markets/2026-11-26-galaxy-walks-back-bitcoin-bottom-call-446786"
-    },
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 05:30:38 +0000",
-        "ts": 1795671038,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Two SEC-registered funds open to ordinary investors marked Ripple stock 70% apart on Sept. 30, and the lower mark sits barely above what the other fund paid in 2018.",
-      "title": "Ripple is worth $90 a share to one fund and $300 to another, SEC filings show",
-      "url": "https://www.coindesk.com/markets/2026/11/26/ripple-is-worth-usd90-a-share-to-one-fund-and-usd300-to-another-sec-filings-show"
-    },
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 05:45:00 +0000",
-        "ts": 1795671900,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "The Block",
-      "summary": "In today's newsletter, Fidelity files for spot Chainlink ETF; Musk's X wins ruling in alleged bitcoin content-farm case; and more.",
-      "title": "Fidelity files for Chainlink ETF, Musk’s X wins ruling in alleged bitcoin content-farm case, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-11-26-fidelity-chainlink-etf-musk-x-ruling-alleged-bitcoin-content-farm-case-more-crypto-news-446755"
-    },
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 06:19:09 +0000",
-        "ts": 1795673949,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "An attacker steered up to 1.9 EH/s of mining power to an impostor pool earlier in November using a weakness most of the industry's largest pools still carry.",
-      "title": "Over 1,000 Bitcoin miners were tricked into working for a thief by a fake internet route",
-      "url": "https://www.coindesk.com/markets/2026/11/26/hackers-hijacked-1-000-plus-bitcoin-mines-in-one-second-by-faking-internet-routes"
-    },
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 06:30:00 +0000",
-        "ts": 1795674600,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "The Block",
-      "summary": "BIT Asset Management's BBIT fund debuted on SIX Swiss Exchange with 350 BTC in assets and a 0.19% annual expense ratio.",
-      "title": "Europe’s only spot bitcoin ETF starts trading in Switzerland, BIT says",
-      "url": "https://www.theblock.co/news/markets/2026-11-26-swiss-bitcoin-etf-bbit-begins-trading-europes-only-446724"
-    },
     {
       "published": {
         "raw": "Thu, 26 Nov 2026 08:01:33 +0000",
@@ -3881,6 +3785,78 @@
       "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
       "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
       "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 23:51:40 +0000",
+        "ts": 1796428300,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
+      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
+    },
+    {
+      "published": {
+        "raw": "Fri, 04 Dec 2026 23:59:34 +0000",
+        "ts": 1796428774,
+        "tz_assumed": false
+      },
+      "score": 3,
+      "source": "CoinDesk",
+      "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
+    },
+    {
+      "published": {
+        "raw": "Sat, 05 Dec 2026 01:33:03 +0000",
+        "ts": 1796434383,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
+    },
+    {
+      "published": {
+        "raw": "Sat, 05 Dec 2026 01:48:30 +0000",
+        "ts": 1796435310,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
+      "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+      "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+    },
+    {
+      "published": {
+        "raw": "Sat, 05 Dec 2026 02:11:09 +0000",
+        "ts": 1796436669,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+    },
+    {
+      "published": {
+        "raw": "Sat, 05 Dec 2026 04:31:00 +0000",
+        "ts": 1796445060,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
+      "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718"
     }
   ],
   "seen": {
@@ -4269,12 +4245,6 @@
       "kraken-blog:https://blog.kraken.com/product/kraken-prime/kraken-prime-to-add-federally-chartered-custody-through-payward-national-trust-company"
     ],
     "media": [
-      "media:https://www.theblock.co/news/business/2026-11-10-etoros-q3-profit-plunges-74-as-weaker-crypto-trading-weighs-on-earnings-437192",
-      "media:https://www.coindesk.com/opinion/2026/11/10/will-stablecoins-survive-once-the-banks-catch-up",
-      "media:https://www.theblock.co/news/ecosystems/2026-11-10-visa-monad-stablecoin-settlement-network-437201",
-      "media:https://decrypt.co/382888/moodys-chainlink-credit-ratings-across-multiple-blockchains",
-      "media:https://decrypt.co/382939/anthropic-sets-ipo-price-range-at-70-to-78-valuing-company-at-up-to-1-4-trillion",
-      "media:https://www.theblock.co/news/business/2026-11-10-bitdeer-reports-record-q3-revenue-as-net-loss-widens-to-125-5-million-437217",
       "media:https://decrypt.co/382806/decrypt-money-account-gets-confidential-transfers-with-solana-privacy-firm-helius",
       "media:https://decrypt.co/382836/solanas-jupiter-expands-beyond-trading-with-token-baskets-yield-vaults-and-new-portfolio",
       "media:https://www.theblock.co/news/ecosystems/2026-11-10-moodys-chainlink-ccip-cross-chain-credit-ratings-pilot-437245",
@@ -5268,7 +5238,13 @@
       "media:https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
       "media:https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
       "media:https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-      "media:https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
+      "media:https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+      "media:https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+      "media:https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+      "media:https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "media:https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+      "media:https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "media:https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718"
     ],
     "okx": [
       "okx:okx-will-launch-re-usd-for-spot-trading",
@@ -5562,7 +5538,10 @@
       "status:coinbase:jmq31z9j8tnq:zxx6j35zn46t",
       "status:coinbase:jmq31z9j8tnq:rsm1n960l8ch",
       "status:coinbase:jmq31z9j8tnq:w7mvr90z1l6q",
-      "status:coinbase:jmq31z9j8tnq:nrb8ms1c01wc"
+      "status:coinbase:jmq31z9j8tnq:nrb8ms1c01wc",
+      "status:coinbase:jflf3qr8qjvn:7cs52l11hmcn",
+      "status:coinbase:jflf3qr8qjvn:yyx211bn6xy7",
+      "status:coinbase:jflf3qr8qjvn:20l00jt5g0ds"
     ],
     "status:kraken": [
       "status:kraken:074rbtn08wzw:wdjylp0m5j5v",
@@ -5878,7 +5857,17 @@
       "status:kraken:x13pv7rw7tj9:2ymkfb0jqx7d",
       "status:kraken:rcyhl2cts1n6:9tyys9rtc12s",
       "status:kraken:rcyhl2cts1n6:4mr2n1px9zcp",
-      "status:kraken:43n8s97kz3bq:h9q8tkxc83tx"
+      "status:kraken:43n8s97kz3bq:h9q8tkxc83tx",
+      "status:kraken:3hz2hh19b4r6:7k5w7z2d7kkd",
+      "status:kraken:3hz2hh19b4r6:t038wxw4sx64",
+      "status:kraken:3hz2hh19b4r6:b0tvdz3pl9r0",
+      "status:kraken:g7cyr129s7tx:ym2s5gx9wbqc",
+      "status:kraken:3hz2hh19b4r6:4lzz28p586cl",
+      "status:kraken:mtjgg6sqty2h:9yzg13tj1qv9",
+      "status:kraken:3hz2hh19b4r6:vp8fd01l4cp1",
+      "status:kraken:3hz2hh19b4r6:m8qfn77gp0bb",
+      "status:kraken:mtjgg6sqty2h:vtn7rvxrwg2z",
+      "status:kraken:g7cyr129s7tx:rmfsyrjf1g3m"
     ],
     "status:solana": [
       "status:solana:3cvfj59zzrgs:j8mfqt6lj9nk",
