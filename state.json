@@ -143,13 +143,13 @@
   ],
   "coins": {
     "BTC": {
-      "anchor_high": "76437.85",
-      "anchor_time": 1793905200,
+      "anchor_high": "76306.26",
+      "anchor_time": 1793923200,
       "level": 4
     },
     "ETH": {
-      "anchor_high": "2265.96",
-      "anchor_time": 1793905200,
+      "anchor_high": "2250.35",
+      "anchor_time": 1794002400,
       "level": 4
     },
     "SOL": {
@@ -158,8 +158,8 @@
       "level": 3
     },
     "XRP": {
-      "anchor_high": "1.2438",
-      "anchor_time": 1793905200,
+      "anchor_high": "1.2217",
+      "anchor_time": 1793923200,
       "level": 4
     }
   },
@@ -546,54 +546,6 @@
   },
   "liveness": {},
   "news": [
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 17:30:00 +0000",
-        "ts": 1795714200,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "A Bitcoin Core contributor found that the wallet's habit of resending stuck payments lets anyone link an address to the computer watching it, for under 35 cents.",
-      "title": "A tiny payment can expose the IP address behind a bitcoin wallet, developer finds",
-      "url": "https://www.coindesk.com/tech/2026/11/26/a-tiny-payment-can-expose-the-ip-address-behind-a-bitcoin-wallet-developer-finds"
-    },
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 17:32:00 +0000",
-        "ts": 1795714320,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "The Cash Leg Moves Onchain An onchain trade requires both the tokenized asset itself and an onchain payment that clears it. Most of this year’s progress has been focused on the asset. Last week bank money started to move onchain too. Last Tuesday, Fed Governor Christopher Waller said that central bank money needs to stay […]",
-      "title": "Tokenized Anthropic Holders Doubled in 3 Days",
-      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-11-26-tokenized-anthropic-holders-doubled-in-3-days-446013"
-    },
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 18:15:29 +0000",
-        "ts": 1795716929,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "Bitcoin and major altcoins rose slightly on Thanksgiving, but a bearish death cross suggests crypto remains weaker than stocks.",
-      "title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-      "url": "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery"
-    },
-    {
-      "published": {
-        "raw": "Thu, 26 Nov 2026 21:01:03 +0000",
-        "ts": 1795726863,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "Decrypt",
-      "summary": "Self-custody means holding your own crypto instead of trusting an exchange. Here's how it works, the wallets involved and the risks.",
-      "title": "What Is Self-Custody? How to Hold Your Own Crypto Keys",
-      "url": "https://decrypt.co/resources/what-is-self-custody-how-to-hold-your-own-crypto-keys"
-    },
     {
       "published": {
         "raw": "Fri, 27 Nov 2026 02:20:00 +0000",
@@ -3737,6 +3689,42 @@
       "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
       "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
       "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
+    },
+    {
+      "published": {
+        "raw": "Sat, 05 Dec 2026 17:56:00 +0000",
+        "ts": 1796493360,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+    },
+    {
+      "published": {
+        "raw": "Sat, 05 Dec 2026 19:26:21 +0000",
+        "ts": 1796498781,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
+      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+    },
+    {
+      "published": {
+        "raw": "Sat, 05 Dec 2026 21:31:28 +0000",
+        "ts": 1796506288,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "The Block",
+      "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
     }
   ],
   "seen": {
@@ -4128,9 +4116,6 @@
       "kraken-blog:https://blog.kraken.com/product/kraken-prime/kraken-prime-to-add-federally-chartered-custody-through-payward-national-trust-company"
     ],
     "media": [
-      "media:https://www.coindesk.com/policy/2026/11/10/crypto-teams-up-with-u-s-government-to-defend-stock-perps-in-legal-fight",
-      "media:https://www.theblock.co/news/markets/2026-11-10-ton-strategy-tonx-q3-2026-earnings-gram-staking-437278",
-      "media:https://www.coindesk.com/business/2026/11/10/goldman-sachs-citi-among-banks-said-to-commit-usd270-million-to-stablecoin-venture",
       "media:https://www.coindesk.com/news-analysis/2026/11/10/crypto-teams-up-with-u-s-government-to-defend-stock-perps-in-legal-fight",
       "media:https://www.theblock.co/news/markets/2026-11-10-grayscale-pledges-1-million-alongside-zcash-ad-blitz-as-token-and-etf-fall-12-437277",
       "media:https://decrypt.co/382953/goldman-citi-global-banks-270-million-challenge-crypto-stablecoin-giants",
@@ -5127,7 +5112,10 @@
       "media:https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
       "media:https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
       "media:https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-      "media:https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
+      "media:https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "media:https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "media:https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+      "media:https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
     ],
     "okx": [
       "okx:okx-will-launch-re-usd-for-spot-trading",
@@ -5424,7 +5412,8 @@
       "status:coinbase:jmq31z9j8tnq:nrb8ms1c01wc",
       "status:coinbase:jflf3qr8qjvn:7cs52l11hmcn",
       "status:coinbase:jflf3qr8qjvn:yyx211bn6xy7",
-      "status:coinbase:jflf3qr8qjvn:20l00jt5g0ds"
+      "status:coinbase:jflf3qr8qjvn:20l00jt5g0ds",
+      "status:coinbase:h0k232jxtfhh:3yfz6mxv44rb"
     ],
     "status:kraken": [
       "status:kraken:074rbtn08wzw:wdjylp0m5j5v",
@@ -5751,7 +5740,9 @@
       "status:kraken:3hz2hh19b4r6:m8qfn77gp0bb",
       "status:kraken:mtjgg6sqty2h:vtn7rvxrwg2z",
       "status:kraken:g7cyr129s7tx:rmfsyrjf1g3m",
-      "status:kraken:g7cyr129s7tx:157f6941lz7x"
+      "status:kraken:g7cyr129s7tx:157f6941lz7x",
+      "status:kraken:bh9wtnzzswsr:1gr7gs14hffj",
+      "status:kraken:bh9wtnzzswsr:qnn2cmt30ctw"
     ],
     "status:solana": [
       "status:solana:3cvfj59zzrgs:j8mfqt6lj9nk",
