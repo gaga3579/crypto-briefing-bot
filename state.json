@@ -143,9 +143,9 @@
   ],
   "coins": {
     "BTC": {
-      "anchor_high": "76256.44",
-      "anchor_time": 1793966400,
-      "level": 4
+      "anchor_high": "76152.43",
+      "anchor_time": 1794042000,
+      "level": 3
     },
     "ETH": {
       "anchor_high": "2250.35",
@@ -153,18 +153,18 @@
       "level": 4
     },
     "SOL": {
-      "anchor_high": "91.48",
-      "anchor_time": 1793973600,
+      "anchor_high": "90.65",
+      "anchor_time": 1793984400,
       "level": 3
     },
     "XRP": {
-      "anchor_high": "1.2014",
-      "anchor_time": 1793966400,
+      "anchor_high": "1.1956",
+      "anchor_time": 1793984400,
       "level": 3
     }
   },
   "depeg": {},
-  "heartbeat": "2026-12-06",
+  "heartbeat": "2026-12-07",
   "incidents": {
     "Binance:security_incident:1793826904": {
       "briefed": true,
@@ -546,174 +546,6 @@
   },
   "liveness": {},
   "news": [
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 07:51:14 +0000",
-        "ts": 1795765874,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "Developers also discussed whether post-quantum readiness should trump other proposals set for the subsequent Ethereum upgrade, Hegotá.",
-      "title": "Ethereum devs schedule Glamsterdam upgrade for Hoodi testnet on Dec. 15",
-      "url": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 09:49:55 +0000",
-        "ts": 1795772995,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "U.S. equity futures extended Wednesday’s rebound after markets closed for Thanksgiving, with AI infrastructure stocks leading premarket gains.",
-      "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
-      "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 10:00:00 +0000",
-        "ts": 1795773600,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "Tether says it has returned $1.28 billion in frozen USDT, but victims can wait years to recover their money and face fees of up to 20%.",
-      "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-      "url": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 10:15:51 +0000",
-        "ts": 1795774551,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "Core developers will ship Glamsterdam's contested gas changes unaltered, after security concerns halted the Hoodi fork in October.",
-      "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-      "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 10:45:02 +0000",
-        "ts": 1795776302,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "The Block",
-      "summary": "Japan’s central bank warned that stablecoins and tokenized deposits need safeguards to prevent fragmentation across the financial system.",
-      "title": "Bank of Japan official says stablecoins need reserve rules to preserve ‘singleness of money’",
-      "url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 10:51:27 +0000",
-        "ts": 1795776687,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "Banco B3 will issue the token, backed one-to-one by reais, and other financial institutions can join from launch.",
-      "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-      "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 11:07:17 +0000",
-        "ts": 1795777637,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said. It wants the SEC to open stock trading to order-book systems.",
-      "title": "Injective asks SEC to allow order books for tokenized stock trading",
-      "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 11:22:42 +0000",
-        "ts": 1795778562,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Pablo Hernández de Cos, chosen to succeed Christine Lagarde, favors blockchain-based banking and has warned against private digital currencies and banks holding bitcoin.",
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 11:34:37 +0000",
-        "ts": 1795779277,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Stocks are broadly higher, but bitcoin has slipped back near $60,000, reversing a turkey day advance.",
-      "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-      "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 11:45:47 +0000",
-        "ts": 1795779947,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Bitcoin (BTC) has risen 1.8% since midnight UTC to around $61,600 and is on course to end seven straight weekly losses.",
-      "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-      "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 12:16:07 +0000",
-        "ts": 1795781767,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Your day-ahead look for Nov. 27, 2026",
-      "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-      "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 13:24:17 +0000",
-        "ts": 1795785857,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "Decrypt",
-      "summary": "Binance has restored all withdrawals after October's hack, as the U.S. says it has helped freeze, seize or return $2.9 billion of the funds.",
-      "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
-      "url": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 13:50:04 +0000",
-        "ts": 1795787404,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "Decrypt",
-      "summary": "Ethereum has rolled out a steady stream of upgrades since 2022. Here’s how those changes fit together—and what’s still ahead.",
-      "title": "What's on the Ethereum Roadmap: Glamsterdam, Hegotá and Beyond",
-      "url": "https://decrypt.co/resources/whats-on-ethereum-roadmap-glamsterdam-hegota-beyond"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 14:24:21 +0000",
-        "ts": 1795789461,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "K33 said recent mathematical advances had not demonstrated a compromise of Bitcoin's cryptography, while urging closer attention to AI.",
-      "title": "AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33",
-      "url": "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549"
-    },
     {
       "published": {
         "raw": "Fri, 27 Nov 2026 18:13:45 +0000",
@@ -3665,6 +3497,54 @@
       "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
       "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+    },
+    {
+      "published": {
+        "raw": "Sun, 06 Dec 2026 11:37:58 +0000",
+        "ts": 1796557078,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+    },
+    {
+      "published": {
+        "raw": "Sun, 06 Dec 2026 15:18:20 +0000",
+        "ts": 1796570300,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
+    },
+    {
+      "published": {
+        "raw": "Sun, 06 Dec 2026 16:01:03 +0000",
+        "ts": 1796572863,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "Decrypt",
+      "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks"
+    },
+    {
+      "published": {
+        "raw": "Sun, 06 Dec 2026 16:31:23 +0000",
+        "ts": 1796574683,
+        "tz_assumed": false
+      },
+      "score": 2,
+      "source": "CoinDesk",
+      "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
     }
   ],
   "seen": {
@@ -4018,7 +3898,9 @@
       "bybit:10242",
       "bybit:10243",
       "bybit:10244",
-      "bybit:10245"
+      "bybit:10245",
+      "bybit:10246",
+      "bybit:10247"
     ],
     "kraken-blog": [
       "kraken-blog:https://blog.kraken.com/kraken-vip/three-nights-in-jackson-hole",
@@ -4056,11 +3938,6 @@
       "kraken-blog:https://blog.kraken.com/product/kraken-prime/kraken-prime-to-add-federally-chartered-custody-through-payward-national-trust-company"
     ],
     "media": [
-      "media:https://www.coindesk.com/news-analysis/2026/11/10/crypto-teams-up-with-u-s-government-to-defend-stock-perps-in-legal-fight",
-      "media:https://www.theblock.co/news/markets/2026-11-10-grayscale-pledges-1-million-alongside-zcash-ad-blitz-as-token-and-etf-fall-12-437277",
-      "media:https://decrypt.co/382953/goldman-citi-global-banks-270-million-challenge-crypto-stablecoin-giants",
-      "media:https://decrypt.co/382962/grayscale-bets-1-million-on-zcash-as-privacy-coin-tumbles",
-      "media:https://www.theblock.co/news/markets/2026-11-10-bitcoin-price-cpi-inflation-73000-support-437301",
       "media:https://decrypt.co/382956/elon-musk-calls-claude-opus-5-5-masterpiece-grok-wont-match",
       "media:https://www.coindesk.com/business/2026/11/10/former-nyse-president-says-stock-issuers-hold-the-key-to-tokenization-as-bullish-builds-its-platform",
       "media:https://decrypt.co/382965/near-ai-breach-exposes-user-details-data-ai-agents",
@@ -5055,7 +4932,12 @@
       "media:https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
       "media:https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "media:https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-      "media:https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+      "media:https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+      "media:https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "media:https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+      "media:https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "media:https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "media:https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
     ],
     "okx": [
       "okx:okx-will-launch-re-usd-for-spot-trading",
@@ -5353,7 +5235,10 @@
       "status:coinbase:jflf3qr8qjvn:7cs52l11hmcn",
       "status:coinbase:jflf3qr8qjvn:yyx211bn6xy7",
       "status:coinbase:jflf3qr8qjvn:20l00jt5g0ds",
-      "status:coinbase:h0k232jxtfhh:3yfz6mxv44rb"
+      "status:coinbase:h0k232jxtfhh:3yfz6mxv44rb",
+      "status:coinbase:5mkcx5vmpgky:f20lwvd6dn5q",
+      "status:coinbase:5mkcx5vmpgky:8stxtdr73ysz",
+      "status:coinbase:5mkcx5vmpgky:dz0490h25w9y"
     ],
     "status:kraken": [
       "status:kraken:074rbtn08wzw:wdjylp0m5j5v",
