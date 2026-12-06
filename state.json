@@ -143,8 +143,8 @@
   ],
   "coins": {
     "BTC": {
-      "anchor_high": "76306.26",
-      "anchor_time": 1793923200,
+      "anchor_high": "76256.44",
+      "anchor_time": 1793966400,
       "level": 4
     },
     "ETH": {
@@ -158,9 +158,9 @@
       "level": 3
     },
     "XRP": {
-      "anchor_high": "1.2217",
-      "anchor_time": 1793923200,
-      "level": 4
+      "anchor_high": "1.2014",
+      "anchor_time": 1793966400,
+      "level": 3
     }
   },
   "depeg": {},
@@ -546,66 +546,6 @@
   },
   "liveness": {},
   "news": [
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 02:20:00 +0000",
-        "ts": 1795746000,
-        "tz_assumed": false
-      },
-      "score": 3,
-      "source": "The Block",
-      "summary": "In today's newsletter, JPMorgan flags bitcoin 'capitulation' as Strategy's NAV multiple sinks; Democrats step up opposition to SEC's crypto plans; and more.",
-      "title": "JPMorgan flags bitcoin ‘capitulation,’ Democrats push back on SEC’s crypto plans, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-11-26-jpmorgan-bitcoin-capitulation-democrats-sec-crypto-plans-more-news-447025"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 04:18:40 +0000",
-        "ts": 1795753120,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "The Block",
-      "summary": "The decision comes after the group met in May in Uzbekistan and identified cross-border digital payments as a new area of cooperation.",
-      "title": "China, Japan, South Korea and ASEAN to form working group on digital payments, crypto regulation",
-      "url": "https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 04:29:47 +0000",
-        "ts": 1795753787,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "Developers have agreed to keep the planned storage charges despite concerns about some existing smart contracts, ending seven weeks of delays to the next major test.",
-      "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
-      "url": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 04:45:47 +0000",
-        "ts": 1795754747,
-        "tz_assumed": false
-      },
-      "score": 1,
-      "source": "CoinDesk",
-      "summary": "Binance says it has fully lifted withdrawal suspensions imposed after October’s $6.3 billion hack, though a small number of networks remain paused for unrelated maintenance.",
-      "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
-      "url": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack"
-    },
-    {
-      "published": {
-        "raw": "Fri, 27 Nov 2026 05:06:32 +0000",
-        "ts": 1795755992,
-        "tz_assumed": false
-      },
-      "score": 2,
-      "source": "CoinDesk",
-      "summary": "The vaults that would hold lenders' money are on track to switch on Dec. 9. The loan system that draws from them still needs one more validator to start its own two-week clock.",
-      "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
-      "url": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins"
-    },
     {
       "published": {
         "raw": "Fri, 27 Nov 2026 07:51:14 +0000",
