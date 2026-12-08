@@ -1,8 +1,6 @@
 name: hourly
 
 on:
-  schedule:
-    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       force_weekly:
@@ -20,6 +18,8 @@ concurrency:
 
 jobs:
   run:
+    # Legacy Telegram delivery is paused; external dispatches must also skip this job.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
